@@ -1,0 +1,61 @@
+{
+  "brief": {
+    "topic": "Birthday Murder Mystery Staycation in Gurugram for 8-12 Players",
+    "occasion_anchor": "Upcoming Birthday Celebrations",
+    "hook_style": "Category Contrast",
+    "angle": "Group Birthday Staycation in Gurugram",
+    "target_length_s": 22,
+    "experiment": "Testing a role-specific group-chat forwarding CTA ('Send this to your group planner before they book another basic pool villa') to increase share rate.",
+    "rationale": "Applies all key evidence-based winning rules: anchors to a birthday occasion, opens with a villa-contrast hook, explicitly states '8-12 players' and 'Gurugram' on-screen in the first 3 seconds, and avoids blacklisted phrases. Isolates a single variable by testing a targeted group-planner CTA."
+  },
+  "package": {
+    "hook_text": "Stop booking basic Gurugram pool villas.",
+    "voiceover_script": "Stop booking basic pool villas for your birthday. Unlock a private mansion in Gurugram for 8 to 12 players where you solve a real murder mystery overnight. You get custom characters, hidden clues, and a thriller storyline all to yourselves. Send this to your group planner before they book another basic pool villa.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "luxury villa pool night party",
+        "on_screen_text": "Skip the basic Gurugram pool villa",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dimly lit vintage mansion hallway",
+        "on_screen_text": "Book a Murder Mystery Mansion (8-12 players)",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "detective reading secret documents desk dimly lit",
+        "on_screen_text": "Custom roles, secret clues & thriller storyline",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "friends laughing around dinner table candle light",
+        "on_screen_text": "An unforgettable overnight birthday staycation",
+        "duration_s": 5.0
+      },
+      {
+        "scene_number": 5,
+        "search_query": "hands typing on smartphone group chat",
+        "on_screen_text": "Send this to your group planner right now",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Ditch the basic birthday pool villa! Take your crew of 8 to 12 players to an immersive murder mystery staycation right in Gurugram. Uncover hidden clues, play your assigned secret characters, and solve a thrilling crime overnight at @mysterymansion.in. Send this to your group planner before they book another basic venue! DM @mysterymansion.in to check availability and lock in your birthday date.",
+    "hashtags": [
+      "#Gurugram",
+      "#DelhiNCR",
+      "#MysteryMansion",
+      "#BirthdayIdeas",
+      "#DelhiEvents",
+      "#GurgaonDiaries",
+      "#ThingsToDoInDelhi",
+      "#UniqueStaycation",
+      "#MurderMysteryParty",
+      "#GroupStaycation",
+      "#DelhiWeekend"
+    ]
+  }
+}

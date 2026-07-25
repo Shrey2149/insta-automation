@@ -1,0 +1,60 @@
+{
+  "brief": {
+    "topic": "Birthday Murder Mystery Staycation in Gurugram",
+    "occasion_anchor": "Upcoming Birthday Plan for 8-12 Friends",
+    "hook_style": "Category Contrast + Specific Group Size Callout",
+    "angle": "Birthday Party Bookings",
+    "target_length_s": 22,
+    "experiment": "Testing a targeted 'Birthday Organizer' share CTA in the final frame ('Send this to the friend whose birthday is next') to isolate if targeted group-role forwarding increases shares compared to generic sharing prompts.",
+    "rationale": "Applies proven evidence from top reels: anchors to a high-intent occasion (Birthdays), calls out group size ('8-12 players') in frame 1, directly mentions Gurugram on-screen, uses a contrast hook ('Bored of regular villa pool parties?'), and completely eliminates blacklisted copy. Isolates a single CTA variable to measure group-chat share velocity."
+  },
+  "package": {
+    "hook_text": "Bored of regular villa birthday parties?",
+    "voiceover_script": "Bored of the same old villa pool parties for birthdays? Bring 8 to 12 of your closest friends to a real-life murder mystery mansion in Gurugram. You'll spend the night decoding hidden clues, confronting suspects, and solving a crime before sunrise. Send this to the friend whose birthday is coming up next!",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "friends pool party night neon lights",
+        "on_screen_text": "Bored of regular villa parties in Gurugram?",
+        "duration_s": 3
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dimly lit vintage luxury mansion interior hallway",
+        "on_screen_text": "Host a real-life Murder Mystery staycation",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "group of friends studying vintage documents magnifying glass dark room",
+        "on_screen_text": "For 8-12 players \u2022 Solve clues overnight",
+        "duration_s": 5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "dramatic dark dinner table friends talking whisper dramatic lighting",
+        "on_screen_text": "Uncover secrets before sunrise",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "group of friends laughing cheering holding glasses party night",
+        "on_screen_text": "Send this to the friend whose birthday is next!",
+        "duration_s": 5
+      }
+    ],
+    "caption": "Bored of standard party venues? Turn your next birthday into an immersive real-life thriller staycation in Gurugram! Grab your group of 8-12 friends, decode secret clues, and solve a mysterious crime overnight at @mysterymansion.in.\n\nSend this to the friend whose birthday is next to lock in your plans!\n\nDM @mysterymansion.in to check available weekend dates.",
+    "hashtags": [
+      "#Gurugram",
+      "#DelhiNCR",
+      "#MurderMystery",
+      "#BirthdayIdeas",
+      "#GurgaonDiaries",
+      "#UniqueThingsToDoInDelhi",
+      "#StaycationDelhi",
+      "#WeekendGetaway",
+      "#MysteryMansion",
+      "#BirthdayPartyIdeas"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "brief": {
+    "topic": "Immersive Murder Mystery Staycation for Birthday Groups in Gurugram",
+    "occasion_anchor": "Group Birthday Celebration",
+    "hook_style": "Category Contrast + Hyper-Local Callout",
+    "angle": "Birthday Party Bookings",
+    "target_length_s": 22,
+    "experiment": "Testing a hyper-specific group chat share prompt targeted at birthday planners vs generic share prompts to measure share rate lift.",
+    "rationale": "Combines proven high-performing elements: 8-12 player mechanic stated in the first 3 seconds, Gurugram location callout in frame 1, and an Airbnb category-contrast opener. Completely eliminates the blacklisted 'unthinkable staycation' phrasing. Anchoring specifically to birthday planning gives viewers a high-intent, immediate trigger to share the video into active group chats."
+  },
+  "package": {
+    "hook_text": "Skip Gurugram clubs for this birthday",
+    "voiceover_script": "Skip the noisy Gurugram clubs this birthday. Rent an entire mansion with 8 to 12 of your friends for an overnight staycation where one of you won't survive the night. Solve clues, decode secret letters, and find the killer before sunrise. Send this to your birthday planning group chat right now.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark vintage estate mansion night atmospheric fog",
+        "on_screen_text": "Skip Gurugram clubs for this birthday...",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "candle flame flickering dark moody room close up",
+        "on_screen_text": "Rent a private mansion with 8-12 friends",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "old letter and magnifying glass on wooden desk",
+        "on_screen_text": "One of you won't survive the night...",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "shadowy silhouette walking down dark vintage hallway",
+        "on_screen_text": "Solve clues & find the killer by sunrise",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "vintage key turning in antique lock close up",
+        "on_screen_text": "Send this to your birthday group chat!",
+        "duration_s": 5.0
+      }
+    ],
+    "caption": "Tired of the same predictable birthday dinners and club nights in Gurugram? \ud83d\udd75\ufe0f\u200d\u2642\ufe0f Lock your group inside a real-life murder mystery thriller with @mysterymansion.in. Gather 8-12 friends, move into a themed mansion for the night, and figure out who amongst you is the murderer before morning. Send this to whoever is planning their birthday next!",
+    "hashtags": [
+      "#Gurugram",
+      "#DelhiNCR",
+      "#MysteryMansion",
+      "#GurugramDiaries",
+      "#BirthdayIdeasDelhi",
+      "#DelhiWeekendGetaways",
+      "#MurderMysteryParty",
+      "#UniqueThingsToDoInDelhi",
+      "#GurugramEvents",
+      "#ThingsToDoInGurugram"
+    ]
+  }
+}

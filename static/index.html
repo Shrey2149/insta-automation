@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mystery Mansion · Reel Machine</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">◑</div>
+      <div>
+        <div class="brand-name">Reel Machine</div>
+        <div class="brand-sub" id="brandUser">@mysterymansion.in</div>
+      </div>
+    </div>
+    <nav id="nav">
+      <button class="nav-item active" data-tab="dashboard">Dashboard</button>
+      <button class="nav-item" data-tab="lessons">Lessons</button>
+      <button class="nav-item" data-tab="studio">Studio</button>
+      <button class="nav-item" data-tab="library">Library</button>
+      <button class="nav-item" data-tab="settings">Settings</button>
+    </nav>
+    <div class="side-foot">
+      <span class="dot" id="statusDot"></span>
+      <span id="statusText">connecting…</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <!-- DASHBOARD -->
+    <section class="tab active" id="tab-dashboard">
+      <header class="tab-head">
+        <div><h1>Dashboard</h1><p class="sub">Your account, and every reel ranked by how long people watched.</p></div>
+        <button class="btn" id="btnCollect">Refresh from Instagram</button>
+      </header>
+      <div class="stats" id="stats"></div>
+      <div class="panel">
+        <div class="panel-head"><h2>Reel leaderboard</h2><span class="hint">by average watch time — your skip-rate signal</span></div>
+        <div class="table-wrap"><table id="reelsTable"><thead><tr>
+          <th>Watch</th><th>Views</th><th>Reach</th><th>Saves</th><th>Shares</th><th>Eng%</th><th class="cap">Caption</th>
+        </tr></thead><tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <!-- LESSONS -->
+    <section class="tab" id="tab-lessons">
+      <header class="tab-head">
+        <div><h1>Lessons</h1><p class="sub">What the machine has learned. Edit freely — it's your memory, not a black box.</p></div>
+        <div class="row">
+          <button class="btn ghost" id="btnSaveLessons">Save edits</button>
+          <button class="btn" id="btnAnalyze">Re-analyze account</button>
+        </div>
+      </header>
+      <div class="panel"><textarea id="lessonsBox" spellcheck="false"></textarea></div>
+    </section>
+
+    <!-- STUDIO -->
+    <section class="tab" id="tab-studio">
+      <header class="tab-head">
+        <div><h1>Studio</h1><p class="sub">Generate a concept, read the full plan, then produce the video.</p></div>
+        <button class="btn" id="btnGenerate">Generate new concept</button>
+      </header>
+      <div id="studioBody" class="studio-grid"></div>
+    </section>
+
+    <!-- LIBRARY -->
+    <section class="tab" id="tab-library">
+      <header class="tab-head">
+        <div><h1>Library</h1><p class="sub">Every reel you've produced. Nothing here is posted yet.</p></div>
+      </header>
+      <div id="libraryGrid" class="library-grid"></div>
+    </section>
+
+    <!-- SETTINGS -->
+    <section class="tab" id="tab-settings">
+      <header class="tab-head">
+        <div><h1>Settings</h1><p class="sub">Tune the machine without touching any files.</p></div>
+        <button class="btn" id="btnSaveSettings">Save settings</button>
+      </header>
+      <div class="panel settings-panel" id="settingsBody"></div>
+      <p class="note">Changes apply to the next concept or video you produce.</p>
+    </section>
+  </main>
+
+  <!-- JOB CONSOLE -->
+  <div class="console" id="console" hidden>
+    <div class="console-card">
+      <div class="console-head">
+        <span id="consoleTitle">Working…</span>
+        <button class="x" id="consoleClose" hidden>close</button>
+      </div>
+      <pre id="consoleLog"></pre>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

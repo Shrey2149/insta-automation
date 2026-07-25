@@ -117,6 +117,7 @@ td .watch{color:var(--amber);font-weight:600}
 
 /* ---- console ---- */
 .console{position:fixed;inset:0;background:rgba(6,5,7,.72);display:grid;place-items:center;z-index:50;padding:24px}
+.console[hidden]{display:none}
 .console-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;width:min(720px,100%);max-height:80vh;display:flex;flex-direction:column}
 .console-head{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);font-weight:600;font-size:14px}
 .console-head .x{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:7px;padding:5px 12px;font-size:12px;cursor:pointer}

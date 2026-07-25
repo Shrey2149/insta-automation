@@ -45,33 +45,45 @@ function jobWithBody(url, body, title, onDone) {
   const u = new String(url); u._body = body; runJob(u, title, onDone);
 }
 
-/* ---------- account + status ---------- */
+/* ---------- account (sidebar + status) ---------- */
+let ACCOUNT = null;
 async function loadAccount() {
   try {
     const a = await api("/api/account");
     if (a.error) throw new Error(a.error);
+    ACCOUNT = a;
     $("#brandUser").textContent = "@" + a.username;
     $("#statusDot").className = "dot ok"; $("#statusText").textContent = "connected";
-    $("#stats").innerHTML = [
-      ["Followers", a.followers_count], ["Posts", a.media_count],
-      ["Account", a.account_type.replace("MEDIA_", "").toLowerCase()],
-    ].map(([k, v]) => `<div class="stat"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
   } catch (e) {
-    $("#statusDot").className = "dot err"; $("#statusText").textContent = "offline";
+    ACCOUNT = null;
+    $("#statusDot").className = "dot err"; $("#statusText").textContent = "Instagram offline";
   }
+  renderStats();
 }
 
 /* ---------- dashboard ---------- */
-async function loadReels() {
-  const rows = await api("/api/reels");
+let REELS = [];
+function renderStats() {
+  const rows = REELS;
   const avg = rows.reduce((s, r) => s + (r.avg_watch_time_ms || 0), 0) / (rows.length || 1) / 1000;
   const best = rows[0];
-  const extra = `
-    <div class="stat"><div class="k">Reels tracked</div><div class="v">${rows.length}</div></div>
+  let cards = "";
+  if (ACCOUNT) {
+    cards += `<div class="stat"><div class="k">Followers</div><div class="v">${ACCOUNT.followers_count}</div></div>
+      <div class="stat"><div class="k">Posts</div><div class="v">${ACCOUNT.media_count}</div></div>`;
+  } else {
+    cards += `<div class="stat"><div class="k">Instagram</div><div class="v" style="font-size:15px;color:var(--muted)">reconnect token</div></div>`;
+  }
+  cards += `<div class="stat"><div class="k">Reels tracked</div><div class="v">${rows.length}</div></div>
     <div class="stat"><div class="k">Avg watch</div><div class="v">${avg.toFixed(1)}<small>s</small></div></div>
     <div class="stat"><div class="k">Best watch</div><div class="v">${((best?.avg_watch_time_ms||0)/1000).toFixed(1)}<small>s</small></div></div>`;
-  const acct = $("#stats").innerHTML.includes('class="k">Reels') ? "" : $("#stats").innerHTML;
-  $("#stats").innerHTML = acct + extra;
+  $("#stats").innerHTML = cards;
+}
+
+async function loadReels() {
+  REELS = await api("/api/reels");
+  const rows = REELS;
+  renderStats();
   $("#reelsTable tbody").innerHTML = rows.map(r => {
     const w = ((r.avg_watch_time_ms || 0) / 1000).toFixed(1);
     const er = r.reach ? ((r.total_interactions || 0) / r.reach * 100).toFixed(1) : "0.0";

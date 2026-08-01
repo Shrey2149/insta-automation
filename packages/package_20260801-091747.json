@@ -1,0 +1,51 @@
+{
+  "brief": {
+    "topic": "8-12 Player Birthday Murder Mystery Overnight Staycation in Gurugram",
+    "occasion_anchor": "Group Birthday Celebrations",
+    "hook_style": "Category Contrast (Gurugram Club/Dinner vs Immersive Mystery Mansion)",
+    "angle": "Group/Party Bookings & Unique Birthday Staycation",
+    "target_length_s": 22,
+    "experiment": "Testing a specific group-organizer visual payoff trigger ('Send this to the group chat planning the next birthday') paired with an 8-12 player clue reveal in the final 3 seconds.",
+    "rationale": "Capitalizes on top-performing event anchoring (birthdays drive high saves/shares) and category contrast hooks, while strictly avoiding blacklisted phrases. It embeds clear 8-12 player mechanics and Gurugram sub-location branding in Frame 1 to maximize watch time and share intent for planning windows of group planning."
+  },
+  "package": {
+    "hook_text": "Skip Gurugram clubs for this birthday mystery",
+    "voiceover_script": "Bored of loud clubs and overpriced birthday dinners in Gurugram? Turn your squad into real detectives. Book an overnight luxury mansion staycation in NCR, where 8 to 12 players unlock secret rooms, solve a gripping murder thriller, and survive the night. Send this to your group chat right now.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark luxury interior candlelight dim moody room",
+        "on_screen_text": "Skip the usual Gurugram birthday club",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "vintage key opening old wooden door dark corridor",
+        "on_screen_text": "Overnight Murder Mystery Staycation in NCR",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "magnifying glass over old secret map documents desk",
+        "on_screen_text": "Solve secret clues with 8-12 friends",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "dramatic silhouette in dark foggy mansion hallway",
+        "on_screen_text": "An immersive live thriller experience",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "hands opening wax sealed envelope secret letter candle",
+        "on_screen_text": "Send this to your birthday group chat!",
+        "duration_s": 5.0
+      }
+    ],
+    "caption": "Swap loud Gurugram clubs for an overnight murder mystery staycation! Gather 8 to 12 of your favorite people and turn your next birthday into a real-life thriller at Mystery Mansion India. Uncover secret clues, decode mysteries, and see who among your friends is the ultimate mastermind. Location: Gurugram, Delhi-NCR. Send this to the group chat planning the next birthday! Bookings open now via link in bio.",
+    "hashtags": [
+      "#GurugramStaycation"
+    ]
+  }
+}

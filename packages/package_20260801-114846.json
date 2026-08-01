@@ -1,0 +1,61 @@
+{
+  "brief": {
+    "content_pillar": "Bored-of-the-usual (clubs, malls, cafes) contrast angle",
+    "topic": "Replacing noisy Gurugram clubs with a private 8-12 player overnight murder mystery mansion stay",
+    "occasion_anchor": "Upcoming Weekend Squad Outing",
+    "hook_style": "Category Contrast",
+    "angle": "Why spend \u20b910,000 shouting over club speakers in CyberHub when your squad of 8-12 can hijack a private mansion in Gurugram for an overnight mystery stay?",
+    "target_length_s": 22,
+    "experiment": "Testing price-and-value category contrast framing in frame 1 to drive higher save and share rates among group planners",
+    "rationale": "Rotates away from the recent streak of birthday posts to target weekend squad planners seeking unique nightlife alternatives in NCR. Applies proven rules: group mechanics (8-12 players), micro-location callout (Gurugram), and contrast hook."
+  },
+  "package": {
+    "hook_text": "Skip CyberHub. Rent a mystery mansion.",
+    "voiceover_script": "Why drop ten thousand rupees shouting over club speakers in CyberHub? Grab your squad of eight to twelve and hijack a private mystery mansion in Gurugram instead. An immersive overnight murder mystery, secret clues, and a private stay all to yourselves. Send this to your group chat\u2014who is solving the crime this weekend?",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark night city neon lights bokeh rainy window",
+        "on_screen_text": "Skip \u20b910k noisy CyberHub clubs...",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dark vintage mansion hallway lantern dim lighting",
+        "on_screen_text": "Hijack a private mystery mansion in Gurugram",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 3,
+        "search_query": "old letter and magnifying glass on wooden desk candle",
+        "on_screen_text": "8-12 players. 1 secret plot. Overnight stay.",
+        "duration_s": 5.0
+      },
+      {
+        "scene_number": 4,
+        "search_query": "candle flame flickering dark room close up moody",
+        "on_screen_text": "Clues, alibis, and a killer among your friends...",
+        "duration_s": 5.0
+      },
+      {
+        "scene_number": 5,
+        "search_query": "vintage key opening old wooden door slow dark",
+        "on_screen_text": "Send this to your squad. Book your mystery.",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Why spend \u20b910,000 shouting over club speakers in CyberHub when your squad can hijack a private mansion in Gurugram for an immersive overnight murder mystery stay? \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\udd6f\ufe0f\n\nGather 8\u201312 of your favorite people, step into a real-life cinematic mystery, and spend the night uncovering secrets, finding clues, and catching the killer in your group.\n\n\ud83d\udcf2 Send this reel straight to your squad group chat and figure out who is playing!\n\ud83d\udce9 DM @mysterymansion.in to reserve your weekend stay.",
+    "hashtags": [
+      "#GurugramNightlife",
+      "#DelhiNCR",
+      "#MysteryMansion",
+      "#GurugramStaycation",
+      "#ThingsToDoInDelhi",
+      "#DelhiWeekend",
+      "#SquadGoals",
+      "#DelhiEvents",
+      "#GurugramDiaries",
+      "#DelhiStaycation"
+    ]
+  }
+}

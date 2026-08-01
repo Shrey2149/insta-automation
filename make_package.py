@@ -24,10 +24,28 @@ PACKAGES_DIR.mkdir(exist_ok=True)
 BUSINESS = """\
 @mysterymansion.in — a real-life immersive MURDER-MYSTERY / detective staycation
 in Delhi-NCR (Gurugram, Noida, Greater Noida). Groups book the mansion for an
-overnight stay and solve a themed mystery. Angles: group/party bookings,
-birthdays, bachelor/bachelorette, thriller theme, unique things to do, weekend
-getaways. The video style is atmospheric stock B-ROLL + voiceover + on-screen
-captions (no one talks to camera — it must work as stock footage + narration).
+overnight stay and solve a themed mystery. The video style is atmospheric stock
+B-ROLL + voiceover + on-screen captions (no one talks to camera — it must work
+as stock footage + narration).
+"""
+
+# The full range of angles this account should cover — rotate across these so
+# the content doesn't collapse onto one theme (e.g. only birthdays).
+CONTENT_PILLARS = """\
+1.  Bachelor / bachelorette parties
+2.  Corporate team outings & team-building
+3.  Friends' weekend getaway / squad trip
+4.  Couples' date night / anniversary
+5.  Family gathering / reunion
+6.  College & student groups, hostel squads
+7.  Festival & seasonal specials (Halloween, Christmas, New Year, Diwali, long weekends)
+8.  "Unique / unusual things to do in Delhi-NCR" (discovery angle)
+9.  How the experience actually works / what a night looks like (educational)
+10. For thriller, crime-show & detective fans (Sherlock/CID/Money-Heist vibe)
+11. Birthday celebrations
+12. Bored-of-the-usual (clubs, malls, cafes) contrast angle
+13. First-time visitor FAQ / myth-busting
+14. Behind-the-scenes: characters, clues, the mansion itself
 """
 
 # ---- Step 1: STRATEGIST ----------------------------------------------------
@@ -35,6 +53,7 @@ captions (no one talks to camera — it must work as stock footage + narration).
 BRIEF_SCHEMA = {
     "type": "OBJECT",
     "properties": {
+        "content_pillar": {"type": "STRING"},
         "topic": {"type": "STRING"},
         "occasion_anchor": {"type": "STRING"},
         "hook_style": {"type": "STRING"},
@@ -43,40 +62,64 @@ BRIEF_SCHEMA = {
         "experiment": {"type": "STRING"},
         "rationale": {"type": "STRING"},
     },
-    "required": ["topic", "occasion_anchor", "hook_style", "angle",
+    "required": ["content_pillar", "topic", "occasion_anchor", "hook_style", "angle",
                  "target_length_s", "experiment", "rationale"],
 }
 
 BRIEF_PROMPT = """\
 {business}
 
-Here are the current LESSONS learned from this account's own performance
-(follow them — they are evidence-based):
+CONTENT PILLARS — the range of angles this account should cover:
+{pillars}
+
+RECENTLY MADE (last few reels — do NOT repeat these angles/pillars):
+{recent}
+
+Here are the current LESSONS about HOW to execute well (hook style, length, CTA,
+pacing). These are craft rules that apply to EVERY topic — they are NOT a reason
+to keep making the same kind of reel:
 
 {lessons}
 
-Recent reels (best and worst by average watch time) for fresh context:
+Recent performance for context (best & worst by watch time):
 {history}
 
-Decide the concept for the NEXT reel. Obey the lessons — especially: anchor to
-an occasion, never reuse the blacklisted "unthinkable staycation" hook, make it
-shareable to a group organizer, and lead with something concrete (group size,
-location, or occasion).
+Decide the concept for the NEXT reel. TWO firm rules:
+1. VARIETY FIRST — pick a content_pillar that is DIFFERENT from the ones made
+   recently above. Deliberately rotate the subject so the feed feels fresh and
+   covers the whole business, not one theme. If recent reels were about birthdays,
+   do NOT make another birthday reel — choose a genuinely different pillar.
+2. Apply the craft lessons to whatever pillar you pick (concrete lead, strong
+   hook, shareable, no blacklisted "unthinkable staycation" phrasing).
 
-Also pick ONE thing to deliberately EXPERIMENT with this time (e.g. a hook
-style, a length, a CTA phrasing) so we can learn cleanly — change only that one
-variable from what's already working.
+Then pick ONE thing to EXPERIMENT with (hook style, length, or CTA phrasing) so
+we can learn cleanly.
 
-Keep target_length_s between 18 and 30. Return the brief.
+Set content_pillar to the pillar name you chose. Keep target_length_s 18-30.
+Return the brief.
 """
 
 
-def strategist(lessons: str, history: str) -> dict:
+def recent_topics(limit: int = 8) -> str:
+    """The pillars/topics of the last few generated packages, so we don't repeat."""
+    items = []
+    for p in sorted(PACKAGES_DIR.glob("package_*.json"), reverse=True)[:limit]:
+        try:
+            b = json.loads(p.read_text()).get("brief", {})
+        except Exception:
+            continue
+        pillar = b.get("content_pillar") or b.get("occasion_anchor") or "?"
+        items.append(f"  - {pillar}: {b.get('topic', '')[:70]}")
+    return "\n".join(items) if items else "  (none yet — this is the first reel)"
+
+
+def strategist(lessons: str, history: str, recent: str) -> dict:
     return gemini.generate_json(
-        BRIEF_PROMPT.format(business=BUSINESS, lessons=lessons, history=history),
+        BRIEF_PROMPT.format(business=BUSINESS, pillars=CONTENT_PILLARS,
+                            recent=recent, lessons=lessons, history=history),
         schema=BRIEF_SCHEMA,
-        system="You are a disciplined short-form video strategist. Evidence over vibes.",
-        temperature=0.6,
+        system="You are a creative strategist who deliberately varies topics to keep a feed fresh.",
+        temperature=0.85,
     )
 
 
@@ -203,9 +246,11 @@ def main() -> None:
         raise SystemExit("No lessons.md yet — run analyze.py first.")
     lessons = LESSONS_PATH.read_text()
     history = recent_history()
+    recent = recent_topics()
 
     print("Step 1/2 — Strategist deciding the concept...")
-    brief = strategist(lessons, history)
+    print("  recently covered:\n" + recent)
+    brief = strategist(lessons, history, recent)
 
     print("Step 2/2 — Creative writing the full package...")
     pkg = creative(brief)

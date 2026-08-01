@@ -1,0 +1,62 @@
+{
+  "brief": {
+    "content_pillar": "For thriller, crime-show & detective fans (Sherlock/CID/Money-Heist vibe)",
+    "topic": "Step inside a real-life crime episode for 14 hours in Noida/Gurugram",
+    "occasion_anchor": "Upcoming weekend true-crime binge night with friends",
+    "hook_style": "Persona Callout & Pop Culture Contrast",
+    "angle": "Stop just watching crime thrillers on Netflix\u2014bring 8 to 12 friends to a private mansion in Gurugram and solve a real overnight murder case yourself.",
+    "target_length_s": 22,
+    "experiment": "Testing a persona-targeted tag hook ('Tag the friend who thinks they are Sherlock/ACP Pradyuman') to drive comment tags and direct message shares compared to event-anchored posts.",
+    "rationale": "Recent reels heavily over-indexed on birthday celebrations and corporate offsites, risking feed fatigue. Shifting to crime-show fans activates an untouched audience segment while applying proven performance rules: displaying explicit group mechanics (8-12 players), micro-location callouts (Gurugram/Noida), and avoiding repetitive 'unique staycation' phrasing."
+  },
+  "package": {
+    "hook_text": "Tag the friend who thinks they're Sherlock",
+    "voiceover_script": "Stop just watching crime thrillers on Netflix. This weekend, gather 8 to 12 friends and step into a real 14-hour murder mystery at a private mansion in Gurugram. Uncover hidden clues, examine evidence, and catch the killer before sunrise. Send this to your crew\u2014who\u2019s solving the case with you?",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark moody room candle flame flickering close up",
+        "on_screen_text": "Stop just watching crime thrillers...",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "old letter magnifying glass on dark desk",
+        "on_screen_text": "Step inside a 14-hour mystery in Gurugram",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "dark empty vintage hallway lamp flickering night",
+        "on_screen_text": "Bring 8 to 12 friends to a private mansion",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "hands examining old evidence photos dark room",
+        "on_screen_text": "Examine clues and catch the killer",
+        "duration_s": 5.0
+      },
+      {
+        "scene_number": 5,
+        "search_query": "rain on window night dark cinematic shadow",
+        "on_screen_text": "Tag your detective squad below",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Stop just watching Netflix crime thrillers\u2014it\u2019s time to live one. \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\n\nGather your squad of 8 to 12 friends and step inside a private mystery mansion in Gurugram/Noida for an overnight case. You\u2019ll decipher hidden evidence, interrogate suspects, and catch the killer before morning.\n\n\ud83d\udc47 Tag the friend who thinks they\u2019re Sherlock or ACP Pradyuman!\n\n\ud83d\udce9 DM @mysterymansion.in to book your weekend staycation.",
+    "hashtags": [
+      "#MysteryMansion",
+      "#DelhiNCR Staycation",
+      "#GurugramDiaries",
+      "#NoidaEvents",
+      "#TrueCrimeFans",
+      "#DelhiImmersiveExperience",
+      "#ThingsToDoInDelhi",
+      "#GurgaonDiaries",
+      "#SherlockVibes",
+      "#DelhiWeekend",
+      "#MurderMysteryGame"
+    ]
+  }
+}

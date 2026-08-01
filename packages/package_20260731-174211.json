@@ -1,0 +1,60 @@
+{
+  "brief": {
+    "topic": "Gurugram Birthday Murder Mystery Overnight Stay",
+    "occasion_anchor": "Upcoming Birthday Party",
+    "hook_style": "Category Contrast (Generic Club/Dinner vs Private Detective Stay)",
+    "angle": "Group Birthday Planning for 8-12 Friends",
+    "target_length_s": 22,
+    "experiment": "Testing a visual 'per-person cost & player split' overlay in frame 2 to lower group share friction",
+    "rationale": "Leverages high-performing Birthday occasion anchoring (previously generated 2x benchmark saves) and Gurugram sub-location callout. Strictly avoids blacklisted generic hooks while directly implementing Rule 1 (showing 8-12 player mechanics in frame 1) and testing a concrete logistical variable to drive group shares."
+  },
+  "package": {
+    "hook_text": "Stop booking basic Gurugram birthday dinners.",
+    "voiceover_script": "Stop booking the same noisy clubs for your birthday in Gurugram. Instead, rent a private luxury mansion with eight to twelve of your closest friends for a real-life murder mystery overnight stay. You get character roles, hidden clues, and a killer among you. Send this to your squad to plan your next birthday!",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark mood candlelight glowing in darkness",
+        "on_screen_text": "Stop booking basic Gurugram birthday dinners",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "old vintage key opening dark wooden door",
+        "on_screen_text": "8-12 Friends \u2022 Private Mansion Stay \u2022 ~\u20b92,500/person",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "hand holding magnifying glass over old map",
+        "on_screen_text": "Uncover secrets, suspects, and hidden clues overnight",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "shadowy hallway lanterns dim night light flickering",
+        "on_screen_text": "One of your friends is the killer",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "dark wine glasses cheers candlelight table night",
+        "on_screen_text": "Tag your birthday squad & plan the mystery",
+        "duration_s": 5.0
+      }
+    ],
+    "caption": "Ditch the loud clubs and basic dinners for your next birthday in Gurugram! Rent a private mansion with 8-12 friends, step into character, and solve a thrilling murder mystery overnight. Split the cost, unmask the killer, and celebrate differently. Send this to your group chat and book your date at @mysterymansion.in!",
+    "hashtags": [
+      "#GurugramBDay",
+      "#GurugramDiaries",
+      "#DelhiNCRStaycation",
+      "#MysteryMansion",
+      "#DelhiBirthdayIdeas",
+      "#UniqueThingsToDoDelhi",
+      "#WeekendGetawayNCR",
+      "#GurugramNightlife",
+      "#MurderMysteryStaycation",
+      "#GroupStaycation"
+    ]
+  }
+}

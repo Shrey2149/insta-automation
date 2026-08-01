@@ -26,7 +26,22 @@ from config import PROJECT_DIR
 PACKAGES_DIR = PROJECT_DIR / "packages"
 OUTPUT_DIR = PROJECT_DIR / "output"
 WORK_DIR = PROJECT_DIR / "data" / "work"
+USED_CLIPS_PATH = PROJECT_DIR / "data" / "used_clips.json"
 W, H, FPS = 1080, 1920, 30
+
+
+def load_used() -> list[str]:
+    if USED_CLIPS_PATH.exists():
+        try:
+            return json.loads(USED_CLIPS_PATH.read_text())
+        except Exception:  # noqa: BLE001
+            return []
+    return []
+
+
+def save_used(ids: list[str]) -> None:
+    # keep only the most recent 300 so old clips eventually become reusable
+    USED_CLIPS_PATH.write_text(json.dumps(ids[-300:]))
 
 
 def run(cmd: list[str]) -> None:
@@ -100,6 +115,9 @@ def main() -> None:
     # 2 + 3. FOOTAGE + NORMALISE --------------------------------------------
     scenes = pkg["scenes"]
     planned = sum(s.get("duration_s", 0) for s in scenes) or total
+    used = load_used()                 # clips used by past reels (skip these)
+    used_set = set(used)
+    this_reel: list[str] = []          # clips picked within this reel (no dupes)
     segments = []
     for s in scenes:
         n = s["scene_number"]
@@ -108,7 +126,10 @@ def main() -> None:
         seg = str(WORK_DIR / f"seg_{n:02d}.mp4")
         query = s["search_query"]
         print(f"2/5 footage — scene {n}: {query!r}")
-        raw = footage.find_clip(query, str(WORK_DIR / f"raw_{n:02d}.mp4"))
+        raw, cid = footage.find_clip(
+            query, str(WORK_DIR / f"raw_{n:02d}.mp4"), used_set | set(this_reel))
+        if cid:
+            this_reel.append(cid)
         if raw:
             try:
                 normalize_clip(raw, dur, seg)
@@ -118,6 +139,8 @@ def main() -> None:
             print("      (no clip found — using dark slate)")
             slate(dur, seg)
         segments.append(seg)
+
+    save_used(used + this_reel)        # remember what this reel used
 
     # concat
     print("3/5 video — stitching scenes...")

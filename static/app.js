@@ -159,30 +159,61 @@ async function loadLibrary() {
 }
 
 /* ---------- settings ---------- */
+function voiceRow(v, cur) {
+  const sel = cur.engine === v.engine && cur.voice === v.voice;
+  return `<label class="vrow ${sel ? "sel" : ""}">
+    <input type="radio" name="voice" value="${v.engine}|${v.voice}" ${sel ? "checked" : ""}>
+    <span class="vname">${esc(v.name)}</span>
+    <button type="button" class="vplay" data-engine="${v.engine}" data-voice="${v.voice}">▶ Preview</button>
+  </label>`;
+}
+
 async function loadSettings() {
   const s = await api("/api/settings");
+  const cur = s.current || { engine: "edge", voice: s.VOICE };
+  const sarvam = (s.sarvam_voices || []).map(v => voiceRow(v, cur)).join("");
+  const indian = (s.indian_voices || []).map(v => voiceRow(v, cur)).join("");
+  const eleven = (s.eleven_voices || []).map(v => voiceRow(v, cur)).join("");
   $("#settingsBody").innerHTML = `
-    <div class="field"><label>Voice engine</label>
-      <div class="desc">ElevenLabs ${s.has_elevenlabs ? '<span class="badge on">key set</span>' : '<span class="badge off">no key</span>'} — used when a voice ID is set below, else free Edge-TTS.</div></div>
-    <div class="field"><label>ElevenLabs voice ID</label>
-      <div class="desc">Adam = <code>pNInz6obpgDQGcFmaJgB</code>. Clear this to force the free Edge-TTS voice.</div>
-      <input id="set_ELEVENLABS_VOICE_ID" value="${esc(s.ELEVENLABS_VOICE_ID)}"></div>
-    <div class="field"><label>Edge-TTS fallback voice</label>
-      <div class="desc">Used if ElevenLabs is off/unavailable.</div>
-      <select id="set_VOICE">
-        ${["en-IN-PrabhatNeural","en-IN-NeerjaNeural","en-US-GuyNeural","en-US-ChristopherNeural","en-GB-RyanNeural"]
-          .map(v => `<option ${v===s.VOICE?"selected":""}>${v}</option>`).join("")}
-      </select></div>
+    <div class="field"><label>Narrator voice</label>
+      <div class="desc">Pick a voice and press ▶ to hear it. Your choice applies to the next video you produce.</div>
+      ${sarvam ? `<div class="vgroup-label">🇮🇳 Sarvam — premium Indian voices <span class="badge on">connected</span></div>
+        <div class="vlist">${sarvam}</div>` :
+        `<div class="vgroup-label">🇮🇳 Sarvam — premium Indian voices <span class="badge off">add SARVAM_API_KEY</span></div>
+        <div class="desc">Get a free key at sarvam.ai → add it to .env as SARVAM_API_KEY → restart, and 10 Indian voices appear here.</div>`}
+      <div class="vgroup-label">Free Indian voices (Edge-TTS)</div>
+      <div class="vlist">${indian}</div>
+      ${eleven ? `<div class="vgroup-label">ElevenLabs — English, premium <span class="badge on">connected</span></div>
+        <div class="vlist">${eleven}</div>` : ""}
+    </div>
     <div class="field"><label>Gemini model (the brain)</label>
       <div class="desc">gemini-flash-latest is the safe default.</div>
       <input id="set_GEMINI_MODEL" value="${esc(s.GEMINI_MODEL)}"></div>`;
+
+  // preview buttons
+  const audio = new Audio();
+  $$(".vplay").forEach(b => b.onclick = async (e) => {
+    e.preventDefault();
+    b.textContent = "⏳ loading";
+    audio.pause();
+    audio.src = `/api/voice_preview?engine=${b.dataset.engine}&voice=${encodeURIComponent(b.dataset.voice)}`;
+    try { await audio.play(); b.textContent = "▶ Preview"; }
+    catch { b.textContent = "✗ error"; }
+  });
+  // row highlight on select
+  $$('input[name="voice"]').forEach(r => r.onchange = () => {
+    $$(".vrow").forEach(x => x.classList.remove("sel"));
+    r.closest(".vrow").classList.add("sel");
+  });
 }
+
 $("#btnSaveSettings").onclick = async () => {
-  const body = {
-    ELEVENLABS_VOICE_ID: $("#set_ELEVENLABS_VOICE_ID").value.trim(),
-    VOICE: $("#set_VOICE").value,
-    GEMINI_MODEL: $("#set_GEMINI_MODEL").value.trim(),
-  };
+  const chosen = ($('input[name="voice"]:checked') || {}).value || "edge|en-IN-NeerjaExpressiveNeural";
+  const [engine, voice] = chosen.split("|");
+  const body = { GEMINI_MODEL: $("#set_GEMINI_MODEL").value.trim(), VOICE_ENGINE: engine };
+  if (engine === "sarvam") body.SARVAM_SPEAKER = voice;
+  else if (engine === "elevenlabs") body.ELEVENLABS_VOICE_ID = voice;
+  else body.VOICE = voice;
   await api("/api/settings", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
   flash($("#btnSaveSettings"), "Saved ✓");
 };

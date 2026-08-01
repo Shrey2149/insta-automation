@@ -1,0 +1,62 @@
+{
+  "brief": {
+    "content_pillar": "Corporate team outings & team-building",
+    "topic": "Replacing standard corporate offsites with a full-night murder mystery investigation for 8-12 colleagues in Gurugram",
+    "occasion_anchor": "Q2 Corporate Offsite & Team Outing",
+    "hook_style": "Visual Challenge Hook (Role-based)",
+    "angle": "Stop doing boring trust-falls and generic corporate dinners\u2014put your team's real detective skills to the test in an overnight mansion investigation.",
+    "target_length_s": 22,
+    "experiment": "Testing an 'HR / Team Lead tag prompt' in voiceover vs generic share CTA to track organizer forwarding rates.",
+    "rationale": "Recent reels heavily over-indexed on birthdays. Moving to Corporate Team Outings captures corporate planners in Cyber City/Gurugram while maintaining proven mechanics like explicit group sizing (8-12 players) and micro-location tags."
+  },
+  "package": {
+    "hook_text": "Ditch trust-falls. Solve a real murder.",
+    "voiceover_script": "Ditch the boring corporate dinners and trust falls. For your next team offsite, bring 8 to 12 colleagues to an overnight mystery mansion in Gurugram. You get locked in, assigned secret roles, and must solve a murder before sunrise. Tag your HR or Team Lead to plan this!",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "candle flame flickering dark room close up",
+        "on_screen_text": "Ditch boring corporate trust-falls.",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dark empty vintage hallway lamp shadows",
+        "on_screen_text": "Overnight murder mystery stay in Gurugram",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "old letter and magnifying glass wooden desk",
+        "on_screen_text": "8-12 colleagues. Secret roles. Real clues.",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "rain on window night moody dark atmosphere",
+        "on_screen_text": "Solve the mystery before sunrise.",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "vintage pocket watch tick close up shadows",
+        "on_screen_text": "Tag your HR or Team Lead!",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Upgrade your Q2 corporate offsite! Forget awkward trust-falls and repetitive team dinners. Book an exclusive overnight stay at @mysterymansion.in in Gurugram, where your team of 8\u201312 becomes the main characters in a live murder mystery thriller. Who on your team is secretly a mastermind... and who is the detective? Tag your HR or Team Lead in the comments to plan your squad's immersive staycation!",
+    "hashtags": [
+      "#Gurugram",
+      "#CorporateOffsite",
+      "#TeamOutingDelhi",
+      "#DelhiNCR",
+      "#GurgaonDiaries",
+      "#MysteryMansion",
+      "#CorporateEventsGurgaon",
+      "#TeamBuildingActivity",
+      "#ImmersiveExperience",
+      "#GurugramEvents",
+      "#StaycationDelhi"
+    ]
+  }
+}

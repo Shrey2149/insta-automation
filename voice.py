@@ -9,11 +9,48 @@ Returns (mp3_path, words) where words = [(text, start_s, end_s), ...].
 """
 import asyncio
 import base64
+import subprocess
 
 import requests
 
 from config import (ELEVENLABS_API_KEY, ELEVENLABS_MODEL, ELEVENLABS_VOICE_ID,
-                    VOICE)
+                    SARVAM_API_KEY, SARVAM_LANG, SARVAM_MODEL, SARVAM_SPEAKER,
+                    VOICE, VOICE_ENGINE)
+
+
+# ---------------------------------------------------------------- Sarvam (Indian)
+
+def _audio_duration(path: str) -> float:
+    out = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+         "-of", "default=nk=1:nw=1", path],
+        capture_output=True, text=True,
+    )
+    return float(out.stdout.strip() or 0)
+
+
+def _sarvam(text: str, out_mp3: str) -> list[tuple[str, float, float]]:
+    if not (SARVAM_API_KEY and SARVAM_SPEAKER):
+        raise RuntimeError("Sarvam not configured (need key + speaker)")
+    resp = requests.post(
+        "https://api.sarvam.ai/text-to-speech",
+        headers={"api-subscription-key": SARVAM_API_KEY, "Content-Type": "application/json"},
+        json={
+            "text": text, "target_language_code": SARVAM_LANG,
+            "model": SARVAM_MODEL, "speaker": SARVAM_SPEAKER,
+            "output_audio_codec": "mp3",
+        },
+        timeout=120,
+    )
+    if not resp.ok:
+        raise RuntimeError(f"Sarvam {resp.status_code}: {resp.text[:160]}")
+    audios = resp.json().get("audios") or []
+    if not audios:
+        raise RuntimeError("Sarvam returned no audio")
+    with open(out_mp3, "wb") as f:
+        f.write(base64.b64decode(audios[0]))
+    # Sarvam gives no timestamps -> interpolate word timings across the duration
+    return _distribute(text, 0.0, _audio_duration(out_mp3))
 
 
 # ---------------------------------------------------------------- ElevenLabs
@@ -98,13 +135,18 @@ def _edge(text: str, out_mp3: str) -> list[tuple[str, float, float]]:
 # ---------------------------------------------------------------- public API
 
 def synthesize(text: str, out_mp3: str) -> tuple[str, list[tuple[str, float, float]]]:
-    if ELEVENLABS_API_KEY and ELEVENLABS_VOICE_ID:
-        try:
+    """Narrate `text` using the selected engine, with Edge-TTS as a safety net."""
+    try:
+        if VOICE_ENGINE == "sarvam" and SARVAM_API_KEY:
+            words = _sarvam(text, out_mp3)
+            print(f"      voice engine: Sarvam ({SARVAM_SPEAKER}, {SARVAM_LANG})")
+            return out_mp3, words
+        if VOICE_ENGINE == "elevenlabs" and ELEVENLABS_API_KEY and ELEVENLABS_VOICE_ID:
             words = _elevenlabs(text, out_mp3)
             print("      voice engine: ElevenLabs")
             return out_mp3, words
-        except Exception as e:
-            print(f"      ElevenLabs failed ({e}); falling back to Edge-TTS")
+    except Exception as e:  # noqa: BLE001
+        print(f"      {VOICE_ENGINE} failed ({e}); falling back to Edge-TTS")
     words = _edge(text, out_mp3)
     print("      voice engine: Edge-TTS")
     return out_mp3, words

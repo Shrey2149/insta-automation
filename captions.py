@@ -50,6 +50,25 @@ def _draw(text, font_size, y_center, out_png,
     img.save(out_png)
 
 
+def _chunk_words(words, words_per_chunk):
+    """Group words into caption chunks, never crossing a sentence boundary.
+
+    A chunk closes at `words_per_chunk` words OR as soon as a word ends a
+    sentence (. ! ?), so one caption never mixes the tail of one sentence with
+    the head of the next.
+    """
+    chunks, chunk = [], []
+    for w in words:
+        chunk.append(w)
+        ends_sentence = w[0].rstrip('"\'').endswith((".", "!", "?"))
+        if len(chunk) >= words_per_chunk or ends_sentence:
+            chunks.append(chunk)
+            chunk = []
+    if chunk:
+        chunks.append(chunk)
+    return chunks
+
+
 def build_images(words, hook_text, work_dir, hook_seconds: float = 1.6,
                  words_per_chunk: int = 3) -> list[dict]:
     work_dir = Path(work_dir)
@@ -63,9 +82,7 @@ def build_images(words, hook_text, work_dir, hook_seconds: float = 1.6,
         overlays.append({"png": str(p), "start": 0.0, "end": hook_seconds})
 
     # Karaoke captions: small word groups, lower third, timed to the voice.
-    idx, i = 0, 0
-    while i < len(words):
-        chunk = words[i:i + words_per_chunk]
+    for idx, chunk in enumerate(_chunk_words(words, words_per_chunk)):
         start = chunk[0][1]
         end = chunk[-1][2]
         if end <= start:
@@ -74,7 +91,18 @@ def build_images(words, hook_text, work_dir, hook_seconds: float = 1.6,
         p = work_dir / f"cap_{idx:03d}.png"
         _draw(text, 80, int(H * 0.72), str(p))
         overlays.append({"png": str(p), "start": start, "end": end})
-        idx += 1
-        i += words_per_chunk
 
     return overlays
+
+
+if __name__ == "__main__":  # self-check: no chunk crosses a sentence boundary
+    w = [(t, 0, 0) for t in
+         "Lock your group inside a mystery. Gather eight to twelve friends now!".split()]
+    cs = _chunk_words(w, 3)
+    for c in cs:
+        assert all(not x[0].rstrip('"\'').endswith((".", "!", "?")) for x in c[:-1]), c
+        assert len(c) <= 3, c
+    assert [x[0] for x in cs[0]] == ["Lock", "your", "group"]
+    assert [x[0] for x in cs[1]] == ["inside", "a", "mystery."]   # closes at the period
+    assert [x[0] for x in cs[2]] == ["Gather", "eight", "to"]
+    print("ok", [[x[0] for x in c] for c in cs])

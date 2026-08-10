@@ -77,7 +77,16 @@ td .watch{color:var(--amber);font-weight:600}
   font-family:var(--mono);font-size:13px;line-height:1.65;resize:vertical;outline:none}
 
 /* ---- studio ---- */
+.studio-select{background:var(--panel);border:1px solid var(--line);color:var(--ink);
+  border-radius:9px;padding:9px 12px;font-size:13.5px;font-family:inherit;cursor:pointer;min-width:210px}
+.studio-select:hover{border-color:var(--muted)}
+.studio-select:focus{outline:none;border-color:var(--amber-dim)}
 .studio-grid{display:flex;flex-direction:column;gap:16px}
+.stage-badge{display:inline-block;font-size:10.5px;font-family:var(--mono);font-weight:600;
+  text-transform:uppercase;letter-spacing:.05em;padding:2px 7px;border-radius:5px;margin-right:8px;vertical-align:middle}
+.stage-badge.awareness{background:rgba(87,201,138,.15);color:var(--good)}
+.stage-badge.interest{background:var(--amber-soft);color:var(--amber)}
+.stage-badge.desire{background:rgba(224,107,107,.15);color:var(--bad)}
 .pkg{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .pkg-head{padding:18px 20px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;cursor:pointer}
 .pkg-head:hover{background:var(--panel-2)}

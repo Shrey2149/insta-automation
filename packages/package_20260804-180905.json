@@ -1,0 +1,62 @@
+{
+  "brief": {
+    "content_pillar": "8. Unique / unusual things to do in Delhi-NCR",
+    "funnel_stage": "awareness",
+    "topic": "Hidden Gem Discovery: An overnight murder mystery mansion where 8-12 friends live inside a crime thrill story for 14 hours",
+    "occasion_anchor": "Upcoming Weekend Squad Outings",
+    "hook_style": "Curiosity & Discovery POV",
+    "angle": "Did you know Delhi-NCR has an escape room you actually sleep in? Showing the secret transition from cozy villa to real-life crime scene for 8-12 players.",
+    "target_length_s": 22,
+    "experiment": "Testing a high-velocity visual reveal hook ('Hidden in Delhi-NCR...') combined with on-screen player count mechanics in frame 1 to maximize shares over saves.",
+    "rationale": "Recent reels heavily saturated birthday and corporate themes. Moving to a pure discovery angle addresses cold top-of-funnel audiences searching for novel weekend group activities, driving organic friend-to-friend shares without asking for bookings."
+  },
+  "package": {
+    "hook_text": "Delhi NCR has a real murder mystery mansion",
+    "voiceover_script": "Did you know there is a secret villa in Delhi NCR where you and ten friends actually sleep inside a live crime story? For fourteen hours, your group uncovers clues, unravels secrets, and solves a murder mystery overnight. Send this to your squad and plan your next secret weekend outing.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark moody luxury villa exterior night",
+        "on_screen_text": "A secret staycation in Delhi-NCR",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "candle flame flickering dark room close up",
+        "on_screen_text": "You and 10 friends live inside a crime thriller",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "old letter and magnifying glass on wooden desk",
+        "on_screen_text": "14 hours to solve a murder overnight",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "vintage key opening old wooden door shadow",
+        "on_screen_text": "Uncover clues before the night ends",
+        "duration_s": 5.0
+      },
+      {
+        "scene_number": 5,
+        "search_query": "rain glass night moody dim lighting",
+        "on_screen_text": "Tag your squad for next weekend",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Did you know you can spend 14 hours living inside a real-life crime thriller right here in Delhi-NCR?\n\nAt @mysterymansion.in, you and your group of 8 to 12 friends book a private mansion for an overnight staycation where everyone becomes a character in a suspenseful murder mystery.\n\nTag your squad who needs to try this! Follow @mysterymansion.in for more unique weekend experiences.",
+    "hashtags": [
+      "#DelhiNCR",
+      "#GurugramDiaries",
+      "#NoidaDiaries",
+      "#ThingsToDoInDelhi",
+      "#DelhiWeekend",
+      "#MurderMystery",
+      "#StaycationDelhi",
+      "#UniqueExperiences",
+      "#DelhiTravel",
+      "#DelhiGram"
+    ]
+  }
+}

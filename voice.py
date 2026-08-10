@@ -9,6 +9,7 @@ Returns (mp3_path, words) where words = [(text, start_s, end_s), ...].
 """
 import asyncio
 import base64
+import re
 import subprocess
 
 import requests
@@ -16,6 +17,28 @@ import requests
 from config import (ELEVENLABS_API_KEY, ELEVENLABS_MODEL, ELEVENLABS_VOICE_ID,
                     SARVAM_API_KEY, SARVAM_LANG, SARVAM_MODEL, SARVAM_SPEAKER,
                     VOICE, VOICE_ENGINE)
+
+# Characters that make TTS engines mispronounce or pause oddly.
+_REPLACEMENTS = {
+    "’": "'", "‘": "'", "“": '"', "”": '"',      # smart quotes -> straight
+    "–": ", ", "—": ", ", "−": ", ",              # dashes -> a clean pause
+    "&": " and ", "%": " percent", "₹": " rupees ",
+    "…": ".", "•": " ",
+}
+
+
+def _sanitize_for_tts(text: str) -> str:
+    """Clean a script so it is spoken correctly (no odd symbols/pronunciations)."""
+    if not text:
+        return text
+    for a, b in _REPLACEMENTS.items():
+        text = text.replace(a, b)
+    text = re.sub(r"(?<=\w)-(?=\w)", " ", text)   # in-word hyphen -> space (14-hour)
+    text = re.sub(r"#\w+", "", text)               # drop stray hashtags
+    text = re.sub(r"\s{2,}", " ", text).strip()
+    if text and text[-1] not in ".!?":
+        text += "."
+    return text
 
 
 # ---------------------------------------------------------------- Sarvam (Indian)
@@ -38,7 +61,7 @@ def _sarvam(text: str, out_mp3: str) -> list[tuple[str, float, float]]:
         json={
             "text": text, "target_language_code": SARVAM_LANG,
             "model": SARVAM_MODEL, "speaker": SARVAM_SPEAKER,
-            "output_audio_codec": "mp3",
+            "output_audio_codec": "mp3", "enable_preprocessing": True,
         },
         timeout=120,
     )
@@ -136,6 +159,7 @@ def _edge(text: str, out_mp3: str) -> list[tuple[str, float, float]]:
 
 def synthesize(text: str, out_mp3: str) -> tuple[str, list[tuple[str, float, float]]]:
     """Narrate `text` using the selected engine, with Edge-TTS as a safety net."""
+    text = _sanitize_for_tts(text)   # clean symbols so pronunciation is correct
     try:
         if VOICE_ENGINE == "sarvam" and SARVAM_API_KEY:
             words = _sarvam(text, out_mp3)

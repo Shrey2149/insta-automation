@@ -1,0 +1,52 @@
+{
+  "brief": {
+    "content_pillar": "How the experience actually works / what a night looks like (educational)",
+    "topic": "The 14-Hour Overnight Murder Mystery Breakdown in Noida",
+    "occasion_anchor": "Upcoming Long Weekend Squad Trip",
+    "hook_style": "Step-by-Step Timeline Visual",
+    "angle": "Demystifying what actually happens from 8 PM check-in to 10 AM reveal: receiving character envelopes, finding hidden mansion clues at midnight, and solving the case over breakfast.",
+    "target_length_s": 22,
+    "experiment": "Testing Save-Focused CTA phrasing ('Save this 14-hour timeline for your squad's next long weekend') vs Share CTA on educational content to measure save conversion leverage.",
+    "rationale": "Avoids recent birthday/bachelorette saturation while tapping into the highest-performing performance signal (Logistical Clarity & Group Mechanics = 6.6s+ watch time). Explicitly specifies 8-12 players, Noida sub-location, and avoids all blacklisted opening lines."
+  },
+  "package": {
+    "hook_text": "Plan your 14 hour mystery staycation",
+    "voiceover_script": "Here is how a fourteen hour murder mystery staycation actually works for eight to twelve friends. You check in at eight PM and open your secret character envelopes. By midnight you are searching dark halls for hidden clues. Over breakfast at ten AM the killer is revealed. Save this timeline for your squad.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "vintage envelope sealed with red wax on dark desk",
+        "on_screen_text": "8:00 PM: Secret envelopes assigned",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "hand holding old brass key dim lantern dark hallway",
+        "on_screen_text": "12:00 AM: Midnight clue hunt begins",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "magnifying glass on old documents dark room candlelight",
+        "on_screen_text": "3:00 AM: Interrogations and secret motives",
+        "duration_s": 5.0
+      },
+      {
+        "scene_number": 4,
+        "search_query": "morning sunlight through window coffee cup retro table moody",
+        "on_screen_text": "10:00 AM: Killer revealed over breakfast",
+        "duration_s": 5.0
+      },
+      {
+        "scene_number": 5,
+        "search_query": "silhouette of group of friends walking in fog at night",
+        "on_screen_text": "Save this for your long weekend squad trip",
+        "duration_s": 4.0
+      }
+    ],
+    "caption": "Looking for the ultimate long weekend squad trip in Noida? Here is what a 14-hour overnight murder mystery staycation looks like for 8 to 12 players! From 8:00 PM check-in to the 10:00 AM reveal over breakfast, your squad steps into a real-life thriller. Save this timeline and send it to your group chat to plan your overnight mystery booking!",
+    "hashtags": [
+      "#MysteryMansion"
+    ]
+  }
+}

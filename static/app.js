@@ -113,7 +113,7 @@ async function loadStudio() {
   body.innerHTML = pkgs.map(p => `
     <div class="pkg" data-file="${p.file}">
       <div class="pkg-head">
-        <div><div class="pkg-topic">${esc(p.topic) || "Concept"}</div>
+        <div><div class="pkg-topic">${stageBadge(p.funnel_stage)}${esc(p.topic) || "Concept"}</div>
           <div class="pkg-hook">“${esc(p.hook)}”</div>
           <div class="pkg-file">${p.file}</div></div>
         <button class="btn small ghost">Open</button>
@@ -123,11 +123,23 @@ async function loadStudio() {
   $$(".pkg-head").forEach(h => h.onclick = () => togglePkg(h.closest(".pkg")));
 }
 
+const STAGE_LABELS = { awareness: "Awareness", interest: "Interest", desire: "Desire" };
+const FUNNEL_GOALS = {
+  awareness: "Reach cold strangers — optimised for reach, shares and “send to a friend”.",
+  interest: "For the curious — optimised for watch time, saves and comments.",
+  desire: "Push warm viewers to book — optimised for DMs, link clicks and bookings.",
+};
+function stageBadge(stage) {
+  if (!STAGE_LABELS[stage]) return "";
+  return `<span class="stage-badge ${stage}">${STAGE_LABELS[stage]}</span>`;
+}
+
 async function togglePkg(el) {
   if (el.classList.contains("open")) { el.classList.remove("open"); return; }
   const data = await api("/api/package/" + el.dataset.file);
   const p = data.package, b = data.brief || {};
   el.querySelector(".pkg-body").innerHTML = `
+    ${b.funnel_stage ? `<h4>Funnel stage</h4><div class="script">${stageBadge(b.funnel_stage)} ${esc(FUNNEL_GOALS[b.funnel_stage] || "")}</div>` : ""}
     <h4>Experiment this reel</h4><div class="script">${esc(b.experiment || "—")}</div>
     <h4>Voiceover script</h4><div class="script">${esc(p.voiceover_script)}</div>
     <h4>Scenes</h4>
@@ -144,7 +156,10 @@ async function togglePkg(el) {
         `<video controls src="/media/${r.video}"></video>`;
     });
 }
-$("#btnGenerate").onclick = () => runJob("/api/generate", "Generating a concept…", () => loadStudio());
+$("#btnGenerate").onclick = () => {
+  const reel_type = ($("#reelType") || {}).value || "auto";
+  jobWithBody("/api/generate", { reel_type }, "Generating a concept…", () => loadStudio());
+};
 
 /* ---------- library ---------- */
 async function loadLibrary() {

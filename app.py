@@ -137,6 +137,7 @@ def api_packages():
             out.append({
                 "file": p.name,
                 "topic": d.get("brief", {}).get("topic", ""),
+                "funnel_stage": d.get("brief", {}).get("funnel_stage", ""),
                 "hook": d.get("package", {}).get("hook_text", ""),
             })
         except Exception:  # noqa: BLE001
@@ -152,12 +153,19 @@ def api_package(name):
     return jsonify(json.loads(p.read_text()))
 
 
+GENERATE_TYPES = {"auto", "awareness", "interest", "desire"}
+
+
 @app.route("/api/generate", methods=["POST"])
 def api_generate():
+    body = request.get_json(silent=True) or {}
+    reel_type = body.get("reel_type", "auto")
+    if reel_type not in GENERATE_TYPES:
+        reel_type = "auto"
     def done():
         p = newest("packages/package_*.json")
         return {"file": p.name, "package": json.loads(p.read_text())} if p else {}
-    return jsonify({"job": start_job(["make_package.py"], on_done=done)})
+    return jsonify({"job": start_job(["make_package.py", "--type", reel_type], on_done=done)})
 
 
 @app.route("/api/produce", methods=["POST"])

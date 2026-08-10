@@ -1,0 +1,62 @@
+{
+  "brief": {
+    "content_pillar": "Festival & seasonal specials",
+    "funnel_stage": "desire",
+    "topic": "Upcoming Long Weekend Squad Staycation in Gurugram",
+    "occasion_anchor": "Upcoming Long Weekend Getaway",
+    "hook_style": "Urgent FOMO + Group Mechanics Visual",
+    "angle": "Showcasing the atmospheric peak moments of an overnight mystery stay\u2014whispering in dim hallways, unlocking secret boxes, and celebrating at midnight\u2014to trigger intense FOMO for groups planning their long weekend.",
+    "target_length_s": 22,
+    "experiment": "Testing high-urgency DM CTA ('DM MYSTERY for remaining long weekend slots') combined with sensory atmospheric footage rather than informational breakdown.",
+    "rationale": "Recent content heavily over-indexed on generic birthday angles and educational breakdowns. Moving to long weekend planning targets ready-to-book groups seeking exclusive weekend plans, leveraging desire-stage sensory FOMO and limited availability to drive direct messages."
+  },
+  "package": {
+    "hook_text": "Long weekend plans? Slots almost gone.",
+    "voiceover_script": "Your squad needs more than a standard dinner this long weekend. Step into a private mansion where a crime has been committed and only your group can solve it. Uncover secret passages, unlock hidden clues, and celebrate till midnight. Send this to your squad and direct message mystery to claim remaining slots.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "candle flame flickering dark room close up",
+        "on_screen_text": "Still no long weekend plans?",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dark empty vintage hallway wall lamp",
+        "on_screen_text": "A private mansion in Gurugram",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 3,
+        "search_query": "hands opening old wooden lock box",
+        "on_screen_text": "Hidden clues and secret rooms",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "old letter and magnifying glass desk",
+        "on_screen_text": "Overnight stay with your squad",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "lantern glowing in dark misty night",
+        "on_screen_text": "DM MYSTERY to reserve now",
+        "duration_s": 5.5
+      }
+    ],
+    "caption": "Long weekend approaching and still no plans for the squad? \ud83d\udd6f\ufe0f\n\nSkip the usual cafe hopping and host an exclusive overnight murder mystery staycation in Gurugram! Solve a high-stakes crime, unlock secret rooms, and celebrate into the night with your favorite people.\n\n\u26a0\ufe0f Slots for the upcoming long weekend are extremely limited.\n\n\ud83d\udc49 DM us 'MYSTERY' right now to secure your mansion stay before slots run out!\n\nTag or share this with your group chat to lock it in!",
+    "hashtags": [
+      "#MysteryMansion",
+      "#GurugramDiaries",
+      "#DelhiNCRStaycation",
+      "#LongWeekendGetaway",
+      "#ThingsToDoInGurugram",
+      "#MurderMysteryStay",
+      "#SquadGoalsDelhi",
+      "#WeekendInGurgaon",
+      "#DelhiWeekendGetaway",
+      "#UniqueStaycation"
+    ]
+  }
+}

@@ -30,6 +30,23 @@ B-ROLL + voiceover + on-screen captions (no one talks to camera — it must work
 as stock footage + narration).
 """
 
+# BRAND SAFETY — words/phrases that name or evoke OTHER murder-mystery products
+# (boxed games, subscription kits, apps) and would make viewers confuse Mystery
+# Mansion with them. Never let these appear in the script, hook, or caption.
+BANNED_TERMS = [
+    "suspect files", "suspects file", "case file", "case files", "hunt a killer",
+    "escape room in a box", "murder mystery box", "murder mystery kit",
+    "murder mystery game night kit", "whodunit box", "detective subscription",
+]
+
+BRAND_SAFETY = (
+    "BRAND SAFETY — Mystery Mansion is a real overnight venue experience, NOT a "
+    "boxed game, kit, app or subscription. Do NOT use any of these terms or "
+    "anything that sounds like a competing product: " + ", ".join(BANNED_TERMS)
+    + ". Describe OUR experience in our own words (mansion, overnight stay, live "
+      "mystery, clues, characters)."
+)
+
 # The full range of angles this account should cover — rotate across these so
 # the content doesn't collapse onto one theme (e.g. only birthdays).
 CONTENT_PILLARS = """\
@@ -56,34 +73,40 @@ CONTENT_PILLARS = """\
 FUNNEL_STAGES = {
     "awareness": {
         "label": "Awareness",
-        "goal": "Reach cold strangers who have never heard of a murder-mystery "
-                "staycation. Optimise for reach, shares and 'send this to a friend'.",
-        "guidance": "Broad, relatable, curiosity- or trend-driven. Angles like "
-                    "'did you know', 'unusual things to do in Delhi-NCR', 'POV', "
-                    "or a stop-doing-the-same-thing contrast. Plant the idea and "
-                    "spark 'wait, this actually exists?'. Do NOT hard-sell booking.",
-        "cta": "a light share/tag/follow CTA (e.g. 'tag someone who'd love this', "
-               "'follow for more') — NOT a booking push.",
+        "goal": "The ONE job: make people realise a place called Mystery Mansion "
+                "EXISTS. Most viewers have never heard of it. Optimise for reach "
+                "and shares so the name spreads.",
+        "guidance": "Lead with the reveal that this is a real thing you can do in "
+                    "Delhi-NCR, and say the name 'Mystery Mansion' clearly. Keep it "
+                    "broad and curiosity-driven ('wait, this exists near me?'). Do "
+                    "NOT explain every detail and do NOT hard-sell booking — the "
+                    "goal is recognition, not the full pitch.",
+        "cta": "a light awareness CTA (e.g. 'follow @mysterymansion.in', "
+               "'tag someone who needs to know this exists') — NOT a booking push.",
     },
     "interest": {
         "label": "Interest",
-        "goal": "Speak to people who now know it exists and are curious. Optimise "
-                "for watch time, saves and comments.",
-        "guidance": "Show HOW it works and what a night actually looks like — the "
-                    "characters, the clues, the mansion, behind-the-scenes, "
-                    "first-timer FAQ. Educational, story-driven, immersive detail "
-                    "that rewards watching to the end.",
+        "goal": "For people who now know Mystery Mansion exists and are curious. "
+                "The job: make them UNDERSTAND it fully — because people who truly "
+                "get how it works are the ones who want to try it. Optimise for "
+                "watch time, saves and comments.",
+        "guidance": "Explain what actually happens: how a night works, the "
+                    "characters, the clues, the mansion, group size, what to "
+                    "expect. Clear and immersive so a first-timer finishes the reel "
+                    "knowing exactly what the experience is.",
         "cta": "a save/comment/follow CTA (e.g. 'save this for your next plan', "
-               "'comment which character you'd be').",
+               "'comment which character you'd want to play').",
     },
     "desire": {
         "label": "Desire",
-        "goal": "Push warm, ready-to-book viewers over the line. Optimise for DMs, "
-                "link clicks and bookings.",
-        "guidance": "Emotional payoff and FOMO. Make them picture THEIR group "
-                    "living it (birthday, bachelorette, corporate, anniversary). "
-                    "Vivid sensory night, the thrill, social-proof / testimonial "
-                    "energy, limited-slots urgency.",
+        "goal": "For people who already understand it. The job: give them a "
+                "concrete REASON to actually try it now. Optimise for DMs, link "
+                "clicks and bookings.",
+        "guidance": "Supply the reason to book: the emotional payoff and FOMO, a "
+                    "specific occasion (birthday, bachelorette, corporate, "
+                    "anniversary, long weekend), the thrill of the night, social "
+                    "proof, and limited-slots urgency. Make them picture THEIR "
+                    "group living it.",
         "cta": "a strong booking CTA (e.g. 'DM to reserve your night', "
                "'book now, slots go fast', 'link in bio').",
     },
@@ -217,10 +240,12 @@ PACKAGE_SCHEMA = {
                 "properties": {
                     "scene_number": {"type": "INTEGER"},
                     "search_query": {"type": "STRING"},
+                    "sound_effect": {"type": "STRING"},
                     "on_screen_text": {"type": "STRING"},
                     "duration_s": {"type": "NUMBER"},
                 },
-                "required": ["scene_number", "search_query", "on_screen_text", "duration_s"],
+                "required": ["scene_number", "search_query", "sound_effect",
+                             "on_screen_text", "duration_s"],
             },
         },
         "caption": {"type": "STRING"},
@@ -235,6 +260,8 @@ PACKAGE_PROMPT = """\
 Concept brief to execute:
 {brief}
 {stage_note}
+{brand_safety}
+
 Produce the complete reel package.
 
 Requirements:
@@ -262,13 +289,29 @@ Requirements:
       scenes like "people playing a murder mystery game".
     * Keep each query 4-8 words, concrete and visual. Avoid bright pool parties,
       corporate offices, or anything that clashes with a suspenseful brand.
-  Give each scene an on_screen_text caption phrase and a duration_s. Durations
-  should sum to about {length} seconds.
+  Give each scene:
+    - a sound_effect: 1-3 words naming a REAL ambient/foley sound that MATCHES
+      that exact scene, so audio and visuals line up (e.g. candle scene ->
+      "fire crackling"; rain-on-window scene -> "rain thunder"; clock/desk scene
+      -> "clock ticking"; hallway/door scene -> "creaking door"; tense reveal ->
+      "suspense drone"). It must be the sound you'd actually hear in that shot —
+      never something unrelated to the visual.
+    - an on_screen_text caption phrase and a duration_s. Durations should sum to
+      about {length} seconds.
 - caption: the Instagram caption — hook line + value + a share CTA + booking nudge.
+  Follow the BRAND SAFETY rule above: never use terms that could confuse Mystery
+  Mansion with a boxed game, kit or app.
 - hashtags: 8-15 relevant hashtags (mix of niche + local + occasion).
 
 Return the package.
 """
+
+
+def _banned_hits(pkg: dict) -> list[str]:
+    """Banned brand-confusing terms that leaked into the script/hook/caption."""
+    blob = " ".join([pkg.get("hook_text", ""), pkg.get("voiceover_script", ""),
+                     pkg.get("caption", "")]).lower()
+    return [t for t in BANNED_TERMS if t in blob]
 
 
 def creative(brief: dict) -> dict:
@@ -279,15 +322,29 @@ def creative(brief: dict) -> dict:
         f"\nThis is a {stage['label'].upper()} reel: {stage['goal']} "
         f"The caption CTA MUST be {stage['cta']}\n" if stage else ""
     )
-    return gemini.generate_json(
-        PACKAGE_PROMPT.format(
-            business=BUSINESS, brief=json.dumps(brief, indent=2),
-            length=length, words=words, stage_note=stage_note,
-        ),
+    prompt = PACKAGE_PROMPT.format(
+        business=BUSINESS, brief=json.dumps(brief, indent=2),
+        length=length, words=words, stage_note=stage_note, brand_safety=BRAND_SAFETY,
+    )
+    pkg = gemini.generate_json(
+        prompt,
         schema=PACKAGE_SCHEMA,
         system="You are a top short-form creative director. Make scroll-stopping, specific reels.",
         temperature=0.8,
     )
+    # Brand-safety backstop: if a banned term slipped through, regenerate once
+    # with an explicit callout before accepting it.
+    hits = _banned_hits(pkg)
+    if hits:
+        print(f"  [brand-safety] regenerating — banned term(s) used: {hits}")
+        pkg = gemini.generate_json(
+            prompt + f"\n\nYou previously used the FORBIDDEN term(s) {hits}. "
+                     "Rewrite with zero mention of them or anything like them.",
+            schema=PACKAGE_SCHEMA,
+            system="You are a top short-form creative director. Make scroll-stopping, specific reels.",
+            temperature=0.8,
+        )
+    return pkg
 
 
 # ---- history for the strategist --------------------------------------------
@@ -324,7 +381,7 @@ def show(brief: dict, pkg: dict) -> None:
     print("\n  SCENES (stock-footage searches):")
     for s in pkg["scenes"]:
         print(f"    {s['scene_number']}. ({s['duration_s']}s) search: {s['search_query']!r}")
-        print(f"        on-screen: {s['on_screen_text']!r}")
+        print(f"        sound: {s.get('sound_effect', '')!r}  on-screen: {s['on_screen_text']!r}")
     print("\n  CAPTION:")
     print("   ", pkg["caption"].replace("\n", "\n    "))
     print("\n  HASHTAGS:", " ".join(pkg["hashtags"]))

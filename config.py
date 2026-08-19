@@ -50,6 +50,9 @@ VOICE_ENGINE = os.getenv("VOICE_ENGINE") or (
 ELEVENLABS_API_KEY = os.getenv("ELEVENLABS_API_KEY", "")
 PEXELS_API_KEY = os.getenv("PEXELS_API_KEY", "")
 PIXABAY_API_KEY = os.getenv("PIXABAY_API_KEY", "")
+# Freesound (free keyword sound-effects API). Optional — no key, no SFX, the
+# reel just builds silent-of-effects as before. Get one at freesound.org/apiv2.
+FREESOUND_API_KEY = os.getenv("FREESOUND_API_KEY", "")
 
 
 def require(name: str) -> str:

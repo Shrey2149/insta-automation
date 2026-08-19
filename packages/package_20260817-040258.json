@@ -1,0 +1,62 @@
+{
+  "brief": {
+    "content_pillar": "Family gathering / reunion",
+    "funnel_stage": "awareness",
+    "topic": "Replacing generic Delhi-NCR farmhouse family get-togethers with a live overnight murder mystery game for 8-12 cousins and relatives",
+    "occasion_anchor": "Cousins reunion / Family weekend staycation",
+    "hook_style": "POV / Visual Curiosity ('POV: Your entire family reunion just got framed for murder')",
+    "angle": "Contrasting the typical boring farmhouse dinner where everyone sits on their phones with an overnight immersive mystery villa where your cousins, siblings, and uncles have to interrogate each other to find the killer",
+    "target_length_s": 22,
+    "experiment": "Testing an opening macro-shot of a sealed classified evidence folder being handed to a family member in Frame 1 to measure 3-second hold rate on family group organizers",
+    "rationale": "Recent reels heavily saturated birthdays, college squads, and nightlife comparisons. Shifting to family reunions taps a completely fresh demographic with high booking capacity (8-12 pax) while maintaining strict adherence to awareness-stage discovery metrics and logistical clarity."
+  },
+  "package": {
+    "hook_text": "POV: Your entire family just got framed.",
+    "voiceover_script": "Instead of another boring farmhouse weekend where everyone stares at their phones, imagine locking eight of your cousins in a private mansion with one dark secret. A body has been found, everyone has a motive, and one of your relatives is the killer. Send this to your family group right now.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "hands sliding vintage envelope dark moody desk",
+        "on_screen_text": "POV: Your family reunion just got framed.",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 2,
+        "search_query": "candle flame flickering dark room close up",
+        "on_screen_text": "Skip the boring farmhouse dinner",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "vintage key on old wooden table shadows",
+        "on_screen_text": "An overnight mystery mansion in Delhi NCR",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "magnifying glass over old newspaper article dark",
+        "on_screen_text": "Interrogate your cousins to find the killer",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "dark empty vintage hallway lantern moody",
+        "on_screen_text": "Send this to your family group chat",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Tired of the same old farmhouse dinners where everyone sits on their phones? Take your next cousins reunion to an overnight murder mystery staycation in Delhi-NCR. You get an entire private villa, personalized suspect files, and one night to uncover the truth. Tag your cousins or share this directly to your family group chat! Follow @mysterymansion.in for unique weekend ideas.",
+    "hashtags": [
+      "#delhincr",
+      "#delhistaycation",
+      "#gurgaonweekend",
+      "#noidadiaries",
+      "#cousinsreunion",
+      "#familygetaway",
+      "#murdermystery",
+      "#thingstododelhi",
+      "#delhiexperiences",
+      "#delhincrgetaway"
+    ]
+  }
+}

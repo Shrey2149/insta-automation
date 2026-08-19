@@ -20,6 +20,7 @@ from pathlib import Path
 
 import captions
 import footage
+import sfx
 import voice
 from config import PROJECT_DIR
 
@@ -90,6 +91,33 @@ def slate(dur: float, out: str) -> None:
     ])
 
 
+def _mix_filter(sfx_inputs: list[tuple[float, float, str]]) -> str:
+    """ffmpeg filter_complex: narration (input 0) + each SFX ducked low, trimmed
+    to its scene and delayed to the scene's start. Voice stays at full level."""
+    parts, labels = [], []
+    for k, (start, dur, _path) in enumerate(sfx_inputs, start=1):
+        ms = int(start * 1000)
+        parts.append(f"[{k}:a]atrim=0:{dur:.3f},adelay={ms}|{ms},volume=0.22[s{k}]")
+        labels.append(f"[s{k}]")
+    parts.append(f"[0:a]{''.join(labels)}amix=inputs={len(sfx_inputs) + 1}"
+                 f":duration=first:normalize=0[a]")
+    return ";".join(parts)
+
+
+def build_audio_mix(voice_mp3: str, sfx_inputs: list[tuple[float, float, str]],
+                    out_mp3: str) -> str:
+    """Mix scene SFX under the narration. No SFX -> return the voice track as-is."""
+    if not sfx_inputs:
+        return voice_mp3
+    cmd = ["ffmpeg", "-y", "-i", voice_mp3]
+    for _s, _d, path in sfx_inputs:
+        cmd += ["-i", path]
+    cmd += ["-filter_complex", _mix_filter(sfx_inputs), "-map", "[a]",
+            "-c:a", "libmp3lame", "-q:a", "2", out_mp3]
+    run(cmd)
+    return out_mp3
+
+
 def main() -> None:
     pkg_path = Path(sys.argv[1]) if len(sys.argv) > 1 else latest_package()
     data = json.loads(pkg_path.read_text())
@@ -119,6 +147,8 @@ def main() -> None:
     used_set = set(used)
     this_reel: list[str] = []          # clips picked within this reel (no dupes)
     segments = []
+    scene_specs = []                   # (scene n, start_s, dur_s, sfx_query) for audio
+    t_cursor = 0.0
     for s in scenes:
         n = s["scene_number"]
         share = s.get("duration_s", planned / len(scenes)) / planned
@@ -139,6 +169,8 @@ def main() -> None:
             print("      (no clip found — using dark slate)")
             slate(dur, seg)
         segments.append(seg)
+        scene_specs.append((n, t_cursor, dur, s.get("sound_effect", "")))
+        t_cursor += dur
 
     save_used(used + this_reel)        # remember what this reel used
 
@@ -150,6 +182,18 @@ def main() -> None:
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat_list),
          "-c", "copy", base])
 
+    # 3.5 SOUND EFFECTS ------------------------------------------------------
+    print("3.5/5 sfx — matching sounds to scenes...")
+    sfx_inputs: list[tuple[float, float, str]] = []
+    for n, start, dur, query in scene_specs:
+        if not query:
+            continue
+        path = sfx.find_sfx(query, str(WORK_DIR / f"sfx_{n:02d}.mp3"))
+        if path:
+            print(f"      scene {n}: {query!r} -> matched")
+            sfx_inputs.append((start, dur, path))
+    audio_name = Path(build_audio_mix(voice_mp3, sfx_inputs, str(WORK_DIR / "mix.mp3"))).name
+
     # 4. CAPTIONS ------------------------------------------------------------
     print("4/5 captions — rendering karaoke overlays...")
     overlays = captions.build_images(words, pkg.get("hook_text", ""), WORK_DIR)
@@ -159,8 +203,8 @@ def main() -> None:
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
     out_mp4 = str(OUTPUT_DIR / f"reel_{stamp}.mp4")
 
-    # inputs: base video, voice, then each caption PNG as a looped still
-    cmd = ["ffmpeg", "-y", "-i", "base.mp4", "-i", "voice.mp3"]
+    # inputs: base video, mixed audio (voice + scene sfx), then caption PNGs
+    cmd = ["ffmpeg", "-y", "-i", "base.mp4", "-i", audio_name]
     for ov in overlays:
         cmd += ["-loop", "1", "-i", Path(ov["png"]).name]
 

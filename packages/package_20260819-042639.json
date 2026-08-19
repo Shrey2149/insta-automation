@@ -1,0 +1,67 @@
+{
+  "brief": {
+    "content_pillar": "Behind-the-scenes: characters, clues, the mansion itself",
+    "funnel_stage": "interest",
+    "topic": "Prop and dossier breakdown: What actually happens inside the 8-12 player character envelopes in Gurugram",
+    "occasion_anchor": "Immersive Squad Mystery Night Staycation",
+    "hook_style": "Tactile Envelope Unboxing / Process Reveal",
+    "angle": "Demystifying the gameplay by showing the exact physical components (sealed character profiles, hidden motive cards, locked evidence boxes, and crime scene logs) so first-time groups understand how intuitive and zero-prep the mystery staycation is.",
+    "target_length_s": 22,
+    "experiment": "Testing tactile prop unboxing footage in frame 1 paired with a game-organizer save CTA ('Save this for when you pick your character squad') to evaluate save rate lift.",
+    "rationale": "Recent reels emphasized broad hooks and party themes, leaving curious prospective bookers wondering how the game mechanically operates. Showing the tangible dossiers, clue locks, and 8-12 player mechanics answers core logistical questions and converts curious viewers into informed leads."
+  },
+  "package": {
+    "hook_text": "Inside your secret mansion staycation envelope",
+    "voiceover_script": "When your squad arrives for an overnight mystery staycation in Gurugram, each person gets a sealed envelope. Inside is your secret identity, hidden motives, and private objectives. As you explore the dark mansion, you will uncover locked evidence and crime logs. Save this for when you pick your character squad.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "hands opening wax sealed envelope candlelight",
+        "sound_effect": "paper tearing envelope",
+        "on_screen_text": "Sealed character dossier upon arrival",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "vintage paper letter magnifying glass desk",
+        "sound_effect": "page turning rustle",
+        "on_screen_text": "Secret motives and private goals",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "antique brass lock wooden box dark",
+        "sound_effect": "metal lock clicking",
+        "on_screen_text": "Locked evidence hidden across rooms",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "candle flame flickering dark moody room",
+        "sound_effect": "fire crackling soft",
+        "on_screen_text": "Zero prep needed for your group",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "dark empty vintage hallway lantern night",
+        "sound_effect": "suspense drone ambient",
+        "on_screen_text": "Save to pick your staycation squad",
+        "duration_s": 4.0
+      }
+    ],
+    "caption": "Curious how a live mystery staycation actually works? Here is what happens when you check in with your squad.\n\nEvery player receives a sealed envelope with a unique character background, private objectives, and concealed motives. There is zero prep required from you. You simply step into the mansion, interrogate your friends over dinner, and follow physical clues across the estate to solve the crime before morning.\n\nSave this post for when you plan your next group staycation in Gurugram! Which friend in your group would make the best detective? Tell us below in the comments.",
+    "hashtags": [
+      "MysteryMansion",
+      "DelhiNCRStaycation",
+      "GurugramStaycation",
+      "DelhiWeekendGetaway",
+      "ImmersiveExperience",
+      "SquadGoalsDelhi",
+      "OvernightMystery",
+      "DelhiNCRDiaries",
+      "GurgaonGetaway",
+      "UniqueExperiencesDelhi"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "brief": {
+    "content_pillar": "College & student groups, hostel squads",
+    "funnel_stage": "awareness",
+    "topic": "Hostel Squad & College Gang Overnight Murder Mystery Stay in Greater Noida",
+    "occasion_anchor": "College Semester Break / Hostel Squad Reunion",
+    "hook_style": "POV Relatable Contrast",
+    "angle": "Upgrading the usual low-effort hostel chai hangout into an overnight 8-12 player detective challenge in Greater Noida where someone in the friend group is the secret killer.",
+    "target_length_s": 22,
+    "experiment": "Testing a 'POV college squad group chat' text overlay hook paired with fast-paced suspenseful prop-unboxing B-roll vs. traditional voiceover lead-in.",
+    "rationale": "Recent reels heavily saturated birthdays, corporate, and long-weekend angles. College squads and student alumni represent a viral, high-sharing demographic in Delhi NCR (especially the Greater Noida university hub). Using an awareness-level relatable squad hook with clear 8-12 player mechanics optimizes for peer-to-peer tagging without hard selling."
+  },
+  "package": {
+    "hook_text": "Your hostel squad needs this plan.",
+    "voiceover_script": "Instead of the same boring hostel chai hangout, imagine booking an entire private mansion in Greater Noida with eight to twelve friends. The catch? A fictional crime just took place, and one person in your group chat is the secret killer. Send this to your college squad and see who survives.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "hands opening wax sealed vintage envelope",
+        "on_screen_text": "POV: College squad upgraded the hangout",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dark empty vintage hallway lantern light",
+        "on_screen_text": "A private mansion in Greater Noida",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "candle flame flickering dark room close up",
+        "on_screen_text": "8 to 12 friends overnight",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "old letter magnifying glass wooden desk",
+        "on_screen_text": "One of you is the secret killer",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "silhouetted figure walking in dark fog",
+        "on_screen_text": "Send this to your squad chat",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Forget the usual hostel chai run. What if your next college reunion was an overnight murder mystery stay in Greater Noida? \ud83d\udd0d\ud83d\udd6f\ufe0f\n\n8 to 12 friends in a private mansion, cinematic clues, and one person in your squad playing the undercover killer.\n\nSend this to your college group chat and tag the friend who would get caught first! \ud83d\udc40 Follow @mysterymansion.in for real-life mystery staycations in Delhi-NCR.",
+    "hashtags": [
+      "#MysteryMansion",
+      "#DelhiNCRStaycation",
+      "#GreaterNoida",
+      "#HostelLifeDelhi",
+      "#CollegeSquadGoals",
+      "#DelhiUniversity",
+      "#ThingsToDoInDelhi",
+      "#MurderMysteryGame",
+      "#DelhiNCRGroupTrips",
+      "#NoidaStaycation"
+    ]
+  }
+}

@@ -132,8 +132,6 @@ def _funnel_block(reel_type: str) -> str:
     return "\n".join(lines)
 
 
-# ---- Step 1: STRATEGIST ----------------------------------------------------
-
 BRIEF_SCHEMA = {
     "type": "OBJECT",
     "properties": {
@@ -225,8 +223,6 @@ def strategist(lessons: str, history: str, recent: str, reel_type: str = "auto")
         brief["funnel_stage"] = reel_type
     return brief
 
-
-# ---- Step 2: CREATIVE ------------------------------------------------------
 
 PACKAGE_SCHEMA = {
     "type": "OBJECT",
@@ -347,8 +343,6 @@ def creative(brief: dict) -> dict:
     return pkg
 
 
-# ---- history for the strategist --------------------------------------------
-
 def recent_history() -> str:
     conn = db.connect()
     rows = db.latest_snapshots(conn)
@@ -362,8 +356,6 @@ def recent_history() -> str:
     bottom = "\n".join(fmt(r) for r in rows[-4:])
     return f"TOP:\n{top}\n\nWORST:\n{bottom}"
 
-
-# ---- pretty print ----------------------------------------------------------
 
 def show(brief: dict, pkg: dict) -> None:
     print("\n" + "=" * 70)

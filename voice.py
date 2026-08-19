@@ -34,14 +34,12 @@ def _sanitize_for_tts(text: str) -> str:
     for a, b in _REPLACEMENTS.items():
         text = text.replace(a, b)
     text = re.sub(r"(?<=\w)-(?=\w)", " ", text)   # in-word hyphen -> space (14-hour)
-    text = re.sub(r"#\w+", "", text)               # drop stray hashtags
+    text = re.sub(r"#\w+", "", text)
     text = re.sub(r"\s{2,}", " ", text).strip()
     if text and text[-1] not in ".!?":
         text += "."
     return text
 
-
-# ---------------------------------------------------------------- Sarvam (Indian)
 
 def _audio_duration(path: str) -> float:
     out = subprocess.run(
@@ -75,8 +73,6 @@ def _sarvam(text: str, out_mp3: str) -> list[tuple[str, float, float]]:
     # Sarvam gives no timestamps -> interpolate word timings across the duration
     return _distribute(text, 0.0, _audio_duration(out_mp3))
 
-
-# ---------------------------------------------------------------- ElevenLabs
 
 def _words_from_alignment(alignment: dict) -> list[tuple[str, float, float]]:
     chars = alignment.get("characters", [])
@@ -119,8 +115,6 @@ def _elevenlabs(text: str, out_mp3: str) -> list[tuple[str, float, float]]:
     return _words_from_alignment(alignment)
 
 
-# ---------------------------------------------------------------- Edge-TTS
-
 def _distribute(text: str, start: float, dur: float) -> list[tuple[str, float, float]]:
     tokens = text.split()
     if not tokens:
@@ -154,8 +148,6 @@ async def _edge_async(text: str, out_mp3: str) -> list[tuple[str, float, float]]
 def _edge(text: str, out_mp3: str) -> list[tuple[str, float, float]]:
     return asyncio.run(_edge_async(text, out_mp3))
 
-
-# ---------------------------------------------------------------- public API
 
 def synthesize(text: str, out_mp3: str) -> tuple[str, list[tuple[str, float, float]]]:
     """Narrate `text` using the selected engine, with Edge-TTS as a safety net."""

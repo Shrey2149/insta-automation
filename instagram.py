@@ -35,8 +35,6 @@ REEL_METRICS = [
 ]
 
 
-# ---------------------------------------------------------------- token care
-
 def _load_token_state() -> dict:
     if TOKEN_PATH.exists():
         return json.loads(TOKEN_PATH.read_text())
@@ -86,8 +84,6 @@ def get_token() -> str:
             print(f"[token] refresh failed ({resp.status_code}): {resp.text[:200]}")
     return state["access_token"]
 
-
-# ---------------------------------------------------------------- API calls
 
 def _get(path: str, **params) -> dict:
     """GET with the token attached, clear errors, and gentle rate-limit retry."""

@@ -129,7 +129,7 @@ def main() -> None:
     for old in WORK_DIR.glob("*"):
         old.unlink()
 
-    # 1. VOICE ---------------------------------------------------------------
+    # 1. VOICE
     print("1/5 voice — narrating script...")
     voice_raw = str(WORK_DIR / "voice_raw.mp3")
     voice_mp3 = str(WORK_DIR / "voice.mp3")
@@ -140,7 +140,7 @@ def main() -> None:
     total = probe_duration(voice_mp3)
     print(f"      narration: {total:.1f}s, {len(words)} words timed")
 
-    # 2 + 3. FOOTAGE + NORMALISE --------------------------------------------
+    # 2 + 3. FOOTAGE + NORMALISE
     scenes = pkg["scenes"]
     planned = sum(s.get("duration_s", 0) for s in scenes) or total
     used = load_used()                 # clips used by past reels (skip these)
@@ -174,7 +174,6 @@ def main() -> None:
 
     save_used(used + this_reel)        # remember what this reel used
 
-    # concat
     print("3/5 video — stitching scenes...")
     concat_list = WORK_DIR / "list.txt"
     concat_list.write_text("".join(f"file '{Path(s).name}'\n" for s in segments))
@@ -182,7 +181,7 @@ def main() -> None:
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat_list),
          "-c", "copy", base])
 
-    # 3.5 SOUND EFFECTS ------------------------------------------------------
+    # 3.5 SOUND EFFECTS
     print("3.5/5 sfx — matching sounds to scenes...")
     sfx_inputs: list[tuple[float, float, str]] = []
     for n, start, dur, query in scene_specs:
@@ -194,11 +193,11 @@ def main() -> None:
             sfx_inputs.append((start, dur, path))
     audio_name = Path(build_audio_mix(voice_mp3, sfx_inputs, str(WORK_DIR / "mix.mp3"))).name
 
-    # 4. CAPTIONS ------------------------------------------------------------
+    # 4. CAPTIONS
     print("4/5 captions — rendering karaoke overlays...")
     overlays = captions.build_images(words, pkg.get("hook_text", ""), WORK_DIR)
 
-    # 5. BURN ----------------------------------------------------------------
+    # 5. BURN
     print("5/5 burn — overlaying voice + captions...")
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
     out_mp4 = str(OUTPUT_DIR / f"reel_{stamp}.mp4")

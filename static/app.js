@@ -3,7 +3,6 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const api = (u, opt) => fetch(u, opt).then(r => r.json());
 const esc = s => (s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-/* ---------- tabs ---------- */
 $$("#nav .nav-item").forEach(b => b.onclick = () => {
   $$("#nav .nav-item").forEach(x => x.classList.remove("active"));
   $$(".tab").forEach(x => x.classList.remove("active"));
@@ -20,7 +19,6 @@ function loadTab(t) {
   if (t === "settings") loadSettings();
 }
 
-/* ---------- job console ---------- */
 function runJob(startUrl, title, onDone) {
   const con = $("#console"), log = $("#consoleLog"), close = $("#consoleClose");
   con.hidden = false; close.hidden = true; $("#consoleTitle").textContent = title;
@@ -45,7 +43,6 @@ function jobWithBody(url, body, title, onDone) {
   const u = new String(url); u._body = body; runJob(u, title, onDone);
 }
 
-/* ---------- account (sidebar + status) ---------- */
 let ACCOUNT = null;
 async function loadAccount() {
   try {
@@ -61,7 +58,6 @@ async function loadAccount() {
   renderStats();
 }
 
-/* ---------- dashboard ---------- */
 let REELS = [];
 function renderStats() {
   const rows = REELS;
@@ -94,7 +90,6 @@ async function loadReels() {
 }
 $("#btnCollect").onclick = () => runJob("/api/collect", "Refreshing from Instagram…", loadReels);
 
-/* ---------- lessons ---------- */
 async function loadLessons() { $("#lessonsBox").value = (await api("/api/lessons")).content || ""; }
 $("#btnSaveLessons").onclick = async () => {
   await api("/api/lessons", { method: "POST", headers: { "Content-Type": "application/json" },
@@ -105,7 +100,6 @@ $("#btnAnalyze").onclick = () => runJob("/api/analyze", "Analyzing your account�
   if (r?.lessons) $("#lessonsBox").value = r.lessons;
 });
 
-/* ---------- studio ---------- */
 async function loadStudio() {
   const pkgs = await api("/api/packages");
   const body = $("#studioBody");
@@ -161,7 +155,6 @@ $("#btnGenerate").onclick = () => {
   jobWithBody("/api/generate", { reel_type }, "Generating a concept…", () => loadStudio());
 };
 
-/* ---------- library ---------- */
 async function loadLibrary() {
   const vids = await api("/api/videos");
   const g = $("#libraryGrid");
@@ -173,7 +166,6 @@ async function loadLibrary() {
   }).join("");
 }
 
-/* ---------- settings ---------- */
 function voiceRow(v, cur) {
   const sel = cur.engine === v.engine && cur.voice === v.voice;
   return `<label class="vrow ${sel ? "sel" : ""}">
@@ -233,9 +225,7 @@ $("#btnSaveSettings").onclick = async () => {
   flash($("#btnSaveSettings"), "Saved ✓");
 };
 
-/* ---------- util ---------- */
 function flash(btn, txt) { const o = btn.textContent; btn.textContent = txt; setTimeout(() => btn.textContent = o, 1500); }
 
-/* ---------- boot ---------- */
 loadAccount();
 loadReels();

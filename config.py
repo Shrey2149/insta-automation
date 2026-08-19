@@ -29,7 +29,6 @@ GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-flash-latest"
 
 LESSONS_PATH = PROJECT_DIR / "lessons.md"  # the system's accumulated wisdom
 
-# --- Voice providers ---------------------------------------------------------
 # Sarvam AI (best Indian voices — 39 speakers, Hinglish). Set SARVAM_API_KEY.
 SARVAM_API_KEY = os.getenv("SARVAM_API_KEY", "")
 SARVAM_SPEAKER = os.getenv("SARVAM_SPEAKER", "aditya")

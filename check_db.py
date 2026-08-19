@@ -5,7 +5,7 @@ Run:  python check_db.py
 import db
 
 print("Connecting to Supabase...")
-conn = db.connect()  # also creates the tables if they don't exist
+conn = db.connect()
 
 with conn.cursor() as cur:
     cur.execute("SELECT version()")

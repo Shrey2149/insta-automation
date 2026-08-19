@@ -33,8 +33,6 @@ jobs: dict[str, dict] = {}
 _account_cache: dict = {"data": None, "at": 0}
 
 
-# ---------------------------------------------------------------- job runner
-
 def _run_job(job_id: str, cmd: list[str], on_done=None) -> None:
     job = jobs[job_id]
     job["status"] = "running"
@@ -67,14 +65,10 @@ def newest(glob_pat: str):
     return files[-1] if files else None
 
 
-# ---------------------------------------------------------------- pages
-
 @app.route("/")
 def index():
     return send_from_directory("static", "index.html")
 
-
-# ---------------------------------------------------------------- account + reels
 
 @app.route("/api/account")
 def api_account():
@@ -107,8 +101,6 @@ def api_collect():
     return jsonify({"job": start_job(["collect_metrics.py"])})
 
 
-# ---------------------------------------------------------------- lessons
-
 @app.route("/api/lessons", methods=["GET", "POST"])
 def api_lessons():
     if request.method == "POST":
@@ -125,8 +117,6 @@ def api_analyze():
         on_done=lambda: {"lessons": LESSONS_PATH.read_text()},
     )})
 
-
-# ---------------------------------------------------------------- studio
 
 @app.route("/api/packages")
 def api_packages():
@@ -177,8 +167,6 @@ def api_produce():
     return jsonify({"job": start_job(["make_video.py", f"packages/{name}"], on_done=done)})
 
 
-# ---------------------------------------------------------------- library
-
 @app.route("/api/videos")
 def api_videos():
     OUTPUT_DIR.mkdir(exist_ok=True)
@@ -194,8 +182,6 @@ def api_videos():
 def media(name):
     return send_from_directory(OUTPUT_DIR, Path(name).name, conditional=True)
 
-
-# ---------------------------------------------------------------- settings
 
 SETTINGS_KEYS = ["VOICE", "ELEVENLABS_VOICE_ID", "GEMINI_MODEL",
                  "VOICE_ENGINE", "SARVAM_SPEAKER", "SARVAM_LANG"]
@@ -323,8 +309,6 @@ def api_settings():
         "current": current,
     })
 
-
-# ---------------------------------------------------------------- jobs
 
 @app.route("/api/job/<jid>")
 def api_job(jid):

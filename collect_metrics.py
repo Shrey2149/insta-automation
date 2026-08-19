@@ -36,7 +36,6 @@ def main() -> None:
               f"avg watch={fmt_watch(insights.get('ig_reels_avg_watch_time'))}")
     conn.commit()
 
-    # ------------------------------------------------ leaderboard
     rows = db.latest_snapshots(conn)
     rows.sort(key=lambda r: r["avg_watch_time_ms"] or 0, reverse=True)
 

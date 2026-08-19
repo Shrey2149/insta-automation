@@ -13,7 +13,6 @@ body{
   display:flex; min-height:100vh; -webkit-font-smoothing:antialiased;
 }
 
-/* ---- sidebar ---- */
 .sidebar{width:236px; flex:0 0 236px; background:#100d13; border-right:1px solid var(--line);
   display:flex; flex-direction:column; padding:22px 16px; position:sticky; top:0; height:100vh}
 .brand{display:flex; gap:12px; align-items:center; padding:0 6px 24px}
@@ -31,7 +30,6 @@ nav{display:flex;flex-direction:column;gap:2px;margin-top:8px}
 .dot.ok{background:var(--good);box-shadow:0 0 8px var(--good)}
 .dot.err{background:var(--bad)}
 
-/* ---- main ---- */
 .main{flex:1;min-width:0;padding:34px 40px 80px;max-width:1100px}
 .tab{display:none} .tab.active{display:block}
 .tab-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:24px;flex-wrap:wrap}
@@ -50,18 +48,15 @@ h2{font-size:15px;margin:0}
 .btn.ghost:hover{border-color:var(--muted);background:var(--panel)}
 .btn.small{padding:7px 13px;font-size:12.5px}
 
-/* ---- panels ---- */
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:18px}
 .panel-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
 
-/* ---- stats ---- */
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:18px}
 .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
 .stat .k{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
 .stat .v{font-family:var(--mono);font-size:28px;font-weight:600;margin-top:8px;font-variant-numeric:tabular-nums}
 .stat .v small{font-size:14px;color:var(--muted)}
 
-/* ---- table ---- */
 .table-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 th{text-align:right;color:var(--muted);font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;
@@ -72,11 +67,9 @@ td.cap{font-family:inherit;color:var(--muted);max-width:340px;white-space:nowrap
 tbody tr:hover{background:var(--panel-2)}
 td .watch{color:var(--amber);font-weight:600}
 
-/* ---- lessons ---- */
 #lessonsBox{width:100%;min-height:60vh;background:transparent;border:0;color:var(--ink);
   font-family:var(--mono);font-size:13px;line-height:1.65;resize:vertical;outline:none}
 
-/* ---- studio ---- */
 .studio-select{background:var(--panel);border:1px solid var(--line);color:var(--ink);
   border-radius:9px;padding:9px 12px;font-size:13.5px;font-family:inherit;cursor:pointer;min-width:210px}
 .studio-select:hover{border-color:var(--muted)}
@@ -107,13 +100,11 @@ td .watch{color:var(--amber);font-weight:600}
 .pkg-video{margin-top:16px}
 .pkg-video video{width:100%;max-width:300px;border-radius:12px;display:block}
 
-/* ---- library ---- */
 .library-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
 .vid-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .vid-card video{width:100%;display:block;background:#000;aspect-ratio:9/16;object-fit:cover}
 .vid-meta{padding:11px 14px;font-size:12px;color:var(--muted);font-family:var(--mono);display:flex;justify-content:space-between}
 
-/* ---- settings ---- */
 .settings-panel{display:flex;flex-direction:column;gap:20px;max-width:560px}
 .field label{display:block;font-size:13px;font-weight:600;margin-bottom:7px}
 .field .desc{color:var(--muted);font-size:12.5px;margin-bottom:9px}
@@ -133,7 +124,6 @@ td .watch{color:var(--amber);font-weight:600}
 .badge.on{background:rgba(87,201,138,.15);color:var(--good)}
 .badge.off{background:var(--panel-2);color:var(--muted)}
 
-/* ---- console ---- */
 .console{position:fixed;inset:0;background:rgba(6,5,7,.72);display:grid;place-items:center;z-index:50;padding:24px}
 .console[hidden]{display:none}
 .console-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;width:min(720px,100%);max-height:80vh;display:flex;flex-direction:column}

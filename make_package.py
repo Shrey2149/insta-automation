@@ -170,7 +170,15 @@ to keep making the same kind of reel:
 Recent performance for context (best & worst by watch time):
 {history}
 
-Decide the concept for the NEXT reel. THREE firm rules:
+YOUR LAST POSTED REEL — how it actually performed on the channel. This is the
+single most important input: the next reel must LEARN from it.
+{last_reel}
+
+Decide the concept for the NEXT reel. FOUR firm rules:
+0. LEARN FROM THE LAST REEL — if it came in BELOW your median watch time or got
+   few saves/shares, name the likely reason (weak hook, wrong occasion/pillar,
+   unclear value, mismatched funnel stage) in the rationale and deliberately fix
+   it this time. If it did well, keep what worked but still change the topic.
 1. MUST BE UNIQUE — the concept has to be genuinely different from EVERY reel
    listed above. That means a different content_pillar AND a different specific
    topic AND a different hook idea. Do NOT produce a re-worded variation, a
@@ -209,11 +217,12 @@ def recent_topics(limit: int = 12) -> str:
     return "\n".join(items) if items else "  (none yet — this is the first reel)"
 
 
-def strategist(lessons: str, history: str, recent: str, reel_type: str = "auto") -> dict:
+def strategist(lessons: str, history: str, recent: str, last_perf: str,
+               reel_type: str = "auto") -> dict:
     brief = gemini.generate_json(
         BRIEF_PROMPT.format(business=BUSINESS, pillars=CONTENT_PILLARS,
                             recent=recent, funnel=_funnel_block(reel_type),
-                            lessons=lessons, history=history),
+                            lessons=lessons, history=history, last_reel=last_perf),
         schema=BRIEF_SCHEMA,
         system="You are a creative strategist who deliberately varies topics to keep a feed fresh.",
         temperature=0.9,
@@ -294,13 +303,57 @@ Requirements:
       never something unrelated to the visual.
     - an on_screen_text caption phrase and a duration_s. Durations should sum to
       about {length} seconds.
-- caption: the Instagram caption — hook line + value + a share CTA + booking nudge.
-  Follow the BRAND SAFETY rule above: never use terms that could confuse Mystery
-  Mansion with a boxed game, kit or app.
-- hashtags: 8-15 relevant hashtags (mix of niche + local + occasion).
+- caption: write it specifically for THIS reel and its funnel stage. Structure:
+    1) FIRST LINE (the only part shown before "...more") — a scroll-stopping hook
+       that EXPANDS hook_text in fresh words (do not repeat it verbatim). Front-load
+       the payoff/curiosity AND the city so it lands in the preview.
+    2) 1-3 short lines of CONCRETE value that match what the reel actually shows —
+       the specific occasion, what the night looks like, who it is for. No vague
+       "unforgettable experience" filler; be specific to this concept.
+    3) A CTA that MATCHES the funnel stage above: awareness -> spread the name
+       (follow @mysterymansion.in / tag someone); interest -> save + comment;
+       desire -> DM to book, slots limited. Do not staple on a booking push when
+       the stage is awareness or interest.
+    4) A short closing line naming the location (Gurugram / Noida / Greater Noida /
+       Delhi-NCR), and for DESIRE only, how to book.
+   Keep it tight (about 3-6 short lines), at most 2-3 on-brand emojis. Obey BRAND
+   SAFETY and never reuse a blacklisted opener.
+- hashtags: 10-14 tags, each lowercase, no spaces, no punctuation, none truncated
+  or cut off, no duplicates, each a real searchable tag. Compose them to fit THIS
+  reel, not a generic list:
+    * 1 brand: mysterymansion
+    * 2-3 local: the reel's exact city (gurugram / noida / greaternoida) + delhincr
+    * 3-4 niche/experience that fit the concept (e.g. murdermystery, mysterydinner,
+      immersiveexperience, staycation, thingstodoindelhi)
+    * 2-3 occasion/pillar tags matching the brief (e.g. bacheloretteparty,
+      corporateoffsite, birthdayplan, longweekendgetaway)
+    * 1-2 broad-reach local tags (e.g. delhithingstodo, weekendvibes)
+   No generic spam (#love, #instagood, #viral) and no single-letter cut-offs.
 
 Return the package.
 """
+
+
+def _clean_hashtags(tags: list[str]) -> list[str]:
+    """Enforce clean, non-broken, de-duped tags and guarantee brand + location.
+
+    Fixes the recurring drawback of truncated / duplicate / low-context tags:
+    strip to [a-z0-9], drop stubs, de-dupe case-insensitively, and make sure the
+    brand and a Delhi-NCR tag are always present. Caps at 15.
+    """
+    import re
+    out, seen = [], set()
+    for t in tags or []:
+        t = re.sub(r"[^a-z0-9]", "", (t or "").lstrip("#").lower())
+        if len(t) < 3 or t in seen:      # drop stubs like "murd" and duplicates
+            continue
+        seen.add(t)
+        out.append(t)
+    for must in ("mysterymansion", "delhincr"):   # always present, always relevant
+        if must not in seen:
+            out.append(must)
+            seen.add(must)
+    return out[:15]
 
 
 def _banned_hits(pkg: dict) -> list[str]:
@@ -340,14 +393,12 @@ def creative(brief: dict) -> dict:
             system="You are a top short-form creative director. Make scroll-stopping, specific reels.",
             temperature=0.8,
         )
+    pkg["hashtags"] = _clean_hashtags(pkg.get("hashtags", []))
     return pkg
 
 
-def recent_history() -> str:
-    conn = db.connect()
-    rows = db.latest_snapshots(conn)
-    conn.close()
-    rows.sort(key=lambda r: r["avg_watch_time_ms"] or 0, reverse=True)
+def recent_history(rows: list) -> str:
+    rows = sorted(rows, key=lambda r: r["avg_watch_time_ms"] or 0, reverse=True)
     def fmt(r):
         w = (r["avg_watch_time_ms"] or 0) / 1000
         cap = (r["caption"] or "(no caption)").replace("\n", " ")[:60]
@@ -355,6 +406,36 @@ def recent_history() -> str:
     top = "\n".join(fmt(r) for r in rows[:6])
     bottom = "\n".join(fmt(r) for r in rows[-4:])
     return f"TOP:\n{top}\n\nWORST:\n{bottom}"
+
+
+def last_reel_performance(rows: list) -> str:
+    """The most-recently-POSTED reel + how it did vs the account benchmark.
+
+    latest_snapshots() returns rows ordered by posted_at DESC, so rows[0] is the
+    last reel that actually went live on the channel. We compare it to the median
+    watch time so the strategist gets a clear better/worse verdict to learn from.
+    """
+    if not rows:
+        return "  (no posted reels tracked yet — run Refresh from Instagram first)"
+    import statistics
+    last = rows[0]
+    watches = [(r["avg_watch_time_ms"] or 0) / 1000 for r in rows]
+    med = statistics.median(watches) if watches else 0.0
+    w = (last["avg_watch_time_ms"] or 0) / 1000
+    reach = last.get("reach") or 0
+    inter = last.get("total_interactions") or 0
+    er = (inter / reach * 100) if reach else 0.0
+    cap = (last.get("caption") or "(no caption)").replace("\n", " ").strip()[:80]
+    verdict = "ABOVE" if w >= med else "BELOW"
+    collected = (last.get("collected_at") or "?")[:10]
+    return (
+        f"  Caption : {cap}\n"
+        f"  Watch   : {w:.1f}s — {verdict} the {med:.1f}s median of your last "
+        f"{len(rows)} reels\n"
+        f"  Reach {reach} | Saves {last.get('saved') or 0} | "
+        f"Shares {last.get('shares') or 0} | Eng {er:.1f}%\n"
+        f"  (metrics synced {collected}; click Refresh from Instagram for fresher numbers)"
+    )
 
 
 def show(brief: dict, pkg: dict) -> None:
@@ -389,14 +470,20 @@ def main() -> None:
     if not LESSONS_PATH.exists():
         raise SystemExit("No lessons.md yet — run analyze.py first.")
     lessons = LESSONS_PATH.read_text()
-    history = recent_history()
+    conn = db.connect()
+    rows = db.latest_snapshots(conn)
+    conn.close()
+    history = recent_history(rows)
+    last_perf = last_reel_performance(rows)
     recent = recent_topics()
 
     label = FUNNEL_STAGES[args.reel_type]["label"] if args.reel_type in FUNNEL_STAGES else "Auto (balance funnel)"
     print(f"Funnel stage requested: {label}")
-    print("Step 1/2 — Strategist deciding the concept...")
+    print("Checking how your LAST posted reel performed on the channel:")
+    print(last_perf)
+    print("\nStep 1/2 — Strategist deciding the concept (learning from the above)...")
     print("  recently covered:\n" + recent)
-    brief = strategist(lessons, history, recent, args.reel_type)
+    brief = strategist(lessons, history, recent, last_perf, args.reel_type)
 
     print("Step 2/2 — Creative writing the full package...")
     pkg = creative(brief)

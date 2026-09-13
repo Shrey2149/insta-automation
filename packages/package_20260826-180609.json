@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "First-time visitor FAQ / myth-busting",
+    "funnel_stage": "interest",
+    "topic": "3 Things Everyone Gets Wrong About an Overnight Murder Mystery Staycation in Delhi-NCR",
+    "occasion_anchor": "Next squad weekend getaway planning",
+    "hook_style": "Myth-busting contrast hook",
+    "angle": "Clarifying first-timer friction points: it is not a cramped 60-minute escape room, nobody needs professional acting skills, and you stay overnight in a luxury villa with food and bedrooms while investigating at your own pace.",
+    "target_length_s": 22,
+    "experiment": "Testing a rapid-fire 'Myth vs. Reality' structure with immediate on-screen visual mechanics (clue dossier unboxing + mansion bedroom tour) in frame 1 to maximize saves and watch time.",
+    "rationale": "The last reel averaged 4.6s watch time (below the 4.9s median) because a generic 'farmhouse outing' hook lacked instant intrigue and actionable mechanical detail. To fix this in the Interest stage, this reel demystifies the entire concept through Pillar 13 (First-time FAQ/Myth-busting)\u2014a pillar unused in recent posts. Clearing up misconceptions (escape room vs. overnight luxury villa stay) removes booking hesitation, directly engaging viewers ready to plan a group stay."
+  },
+  "package": {
+    "hook_text": "3 Myths About Our Mystery Staycation",
+    "voiceover_script": "Three myths about our Delhi NCR mystery staycation. First, this is not a one hour escape room. You get an entire luxury villa overnight. Second, zero acting skills required. Just explore clues at your own pace. And third, dinner is served while the mystery unfolds. Save this for your next squad getaway.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark luxury villa living room shadows candlelight",
+        "sound_effect": "creaking wooden floor",
+        "on_screen_text": "MYTH: It is a 60-minute escape room",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "hands opening vintage leather folder desk candle",
+        "sound_effect": "paper rustling",
+        "on_screen_text": "REALITY: An overnight luxury mansion stay",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "magnifying glass examining old handwritten letter dark",
+        "sound_effect": "clock ticking",
+        "on_screen_text": "MYTH: You need professional acting skills",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "candlelit dining table wine glasses dark room",
+        "sound_effect": "glasses clinking",
+        "on_screen_text": "REALITY: Gourmet dinner and unhurried clue hunting",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "vintage brass key turning dark antique door",
+        "sound_effect": "door latch click",
+        "on_screen_text": "Save this for your next squad plan",
+        "duration_s": 4.0
+      }
+    ],
+    "caption": "Planning a Delhi NCR squad getaway but confused about how an overnight murder mystery actually works?\n\nIt is not a cramped 60-minute escape room or awkward amateur theatre. You get an entire private luxury villa overnight, assigned character profiles, and a live storyline that unfolds over dinner and drinks at your own pace.\n\nSave this for your next group weekend and comment below: who in your squad is cracking first under interrogation? \ud83d\udd0d\n\nHosted at private villas in Gurugram, Noida, and Greater Noida.",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "noida",
+      "delhincr",
+      "murdermystery",
+      "immersiveexperience",
+      "staycation",
+      "thingstodoindelhi",
+      "weekendgetaway",
+      "squadtrip",
+      "groupgetaway",
+      "delhithingstodo"
+    ]
+  }
+}

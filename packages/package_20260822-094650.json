@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Couples' date night / anniversary",
+    "funnel_stage": "desire",
+    "topic": "4-Couple Overnight Murder Mystery Staycation in Gurugram (Upgrading the Group Date Night)",
+    "occasion_anchor": "Group Date Night / Anniversary Getaway",
+    "hook_style": "Category Upgrade / Relatable FOMO Challenge",
+    "angle": "Confronting the routine of repetitive couple dinner dates by showing what happens when 4 couples (8 players) spend 14 hours trapped in a private Gurugram mystery mansion interrogating each other, ending with high urgency on weekend slot availability.",
+    "target_length_s": 22,
+    "experiment": "Testing an ultra-specific couple-squad prompt ('Send this to the 3 other couples in your group') paired with limited weekend slot urgency to measure DM conversion rate against standard friend squad reels.",
+    "rationale": "Pillar 4 (Couples/Anniversary) has not been featured in recent reels, bringing fresh subject rotation. Structuring the stay around 4 couples instantly satisfies the proven 8-player minimum logistical rule while giving warm prospects an immediate, concrete social context to rally bookings."
+  },
+  "package": {
+    "hook_text": "Upgrade your next four couple date.",
+    "voiceover_script": "Stop doing the same noisy cafe dinner with your couple squad. Lock eight of you in a private Gurugram mansion for an overnight mystery stay. Four couples, hidden secrets, and fourteen hours to find the killer among you. Send this to three other couples and message us to reserve your weekend.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "wine glasses on dark moody dinner table",
+        "sound_effect": "glasses clinking",
+        "on_screen_text": "Another predictable group dinner?",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "mansion iron gate night fog atmospheric",
+        "sound_effect": "creaking iron gate",
+        "on_screen_text": "Four couples. One private mansion.",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "hands opening vintage envelope candle flame",
+        "sound_effect": "paper rustling",
+        "on_screen_text": "Fourteen hours to uncover secrets.",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "shadows whispering dark hallway lantern",
+        "sound_effect": "suspense drone",
+        "on_screen_text": "One of you is guilty.",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "antique brass key on wooden desk",
+        "sound_effect": "heavy door lock",
+        "on_screen_text": "DM to claim your weekend.",
+        "duration_s": 5.0
+      }
+    ],
+    "caption": "Ditch the standard group dinner date for an overnight murder mystery in Gurugram. \ud83d\udd6f\ufe0f\n\nGather four couples and take over an entire private mansion for fourteen hours of hidden clues, dark secrets, and immersive roleplay.\n\nWeekend slots are strictly limited and fill fast. DM us right now to check availability and reserve your night.\n\nGurugram, Delhi-NCR | DM to book your date",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "murdermystery",
+      "mysterydinner",
+      "immersiveexperience",
+      "staycation",
+      "groupdatenight",
+      "datenightdelhi",
+      "weekendgetawaydelhi",
+      "thingstodoindelhi",
+      "delhithingstodo"
+    ]
+  }
+}

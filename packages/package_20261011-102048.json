@@ -1,0 +1,70 @@
+{
+  "brief": {
+    "content_pillar": "Friends' weekend getaway / squad trip",
+    "funnel_stage": "awareness",
+    "topic": "Discovering Mystery Mansion: The secret overnight estate 45 minutes from Delhi where an 8-12 friend squad plays out a live detective thriller",
+    "occasion_anchor": "Upcoming weekend getaway with friends",
+    "hook_style": "Curiosity Reveal / Map-Drop Hook",
+    "angle": "Exposing the existence of a real-life detective manor in Greater Noida where friend groups stay overnight instead of booking another generic farmhouse",
+    "target_length_s": 22,
+    "experiment": "Testing a rapid map-to-manor zoom visual transition paired with a direct location-tag hook ('Did you know Delhi-NCR has a real Mystery Mansion?') to evaluate top-of-funnel share velocity vs previous narrative story-arc reels",
+    "rationale": "The previous reel delivered an impressive 10.4s watch time because narrative cliffhangers hold attention, but reach remained capped at 335 because it was Part 3 of an ongoing story rather than an open discovery post. To achieve true awareness reach, this concept rotates to the unserved Friends' Weekend Getaway pillar, clearly names 'Mystery Mansion' in the first two seconds, showcases 8-12 friends reviewing physical case files in Greater Noida, and pairs it with a low-friction awareness CTA to trigger friend-to-friend DM shares."
+  },
+  "package": {
+    "hook_text": "A real Mystery Mansion exists near Delhi",
+    "voiceover_script": "Did you know Delhi has a real Mystery Mansion tucked forty-five minutes away in Greater Noida? Instead of another generic farmhouse weekend, you and eight to twelve friends take over an entire estate for an overnight stay to solve a live mystery together. Send this to the group chat and see who solves it.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "car headlights driving dark misty road forest",
+        "sound_effect": "car engine rumble",
+        "on_screen_text": "45 minutes outside Delhi...",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dark empty vintage hallway lamp shadows",
+        "sound_effect": "creaking door",
+        "on_screen_text": "A hidden overnight manor exists",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "old letter and magnifying glass on wooden desk",
+        "sound_effect": "clock ticking",
+        "on_screen_text": "You and your crew solve a live mystery",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "shadows of people talking dim candlelit room",
+        "sound_effect": "whispering voices",
+        "on_screen_text": "Skip the generic weekend farmhouse",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "candle flame flickering dark room close up",
+        "sound_effect": "suspense drone",
+        "on_screen_text": "Tag your detective squad",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "There is a secret detective estate hiding just outside Delhi. \ud83d\udd6f\ufe0f\n\nInstead of booking another basic farmhouse for your crew, you can take over a private manor for an overnight stay where your group plays through an immersive live mystery.\n\nTag the friends who need to know this exists and follow @mysterymansion.in to see what happens after dark.\n\nGreater Noida, Delhi-NCR",
+    "hashtags": [
+      "mysterymansion",
+      "greaternoida",
+      "delhincr",
+      "delhi",
+      "murdermystery",
+      "immersiveexperience",
+      "staycation",
+      "thingstodoindelhi",
+      "squadtrip",
+      "weekendgetaway",
+      "friendstrip",
+      "delhithingstodo",
+      "weekendvibes"
+    ]
+  }
+}

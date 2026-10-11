@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Birthday celebrations",
+    "funnel_stage": "desire",
+    "topic": "Private Mansion Birthday Takeover: Replacing noisy club tables with an 8-12 player overnight murder mystery in Greater Noida",
+    "occasion_anchor": "Milestone 25th or 30th Birthday",
+    "hook_style": "Financial & experiential contrast hook",
+    "angle": "Compare burning 40k INR on a 3-hour noisy bar tab in Gurgaon with booking a private, cinematic estate for 14 hours where your 8-12 closest friends receive personalized suspect dossiers, solve a crime, and sleep over.",
+    "target_length_s": 22,
+    "experiment": "Testing keyword DM automation trigger ('DM BIRTHDAY for remaining weekend slots') paired with explicit date-scarcity over a generic link-in-bio prompt to drive direct booking conversations.",
+    "rationale": "The previous reel succeeded on retention (10.4s watch time vs 5.2s median) through suspenseful storytelling, but lacked booking urgency. To pivot into the Desire stage, this concept harnesses that high-tension cinematic B-roll while anchoring directly to milestone birthdays. It implements our craft rules: micro-location clarity (Greater Noida), group sizing (8-12 players in the first 3 seconds), and category contrast against generic Delhi-NCR nightlife to generate immediate organizer FOMO."
+  },
+  "package": {
+    "hook_text": "Skip the noisy bar tab this birthday",
+    "voiceover_script": "Instead of burning forty thousand rupees on a loud Gurgaon club table for three hours, take over a private estate in Greater Noida. Bring eight to twelve of your closest friends for an overnight stay where everyone gets a secret character and a live mystery to solve. Send us a message to claim your birthday weekend.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dimly lit grand mansion hallway shadows",
+        "sound_effect": "creaking floorboards",
+        "on_screen_text": "Forty thousand on a club table?",
+        "duration_s": 4
+      },
+      {
+        "scene_number": 2,
+        "search_query": "vintage key turning in lock dark",
+        "sound_effect": "key turning lock",
+        "on_screen_text": "Or a private mansion takeover in Greater Noida",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "hands holding old vintage letter candlelight",
+        "sound_effect": "paper rustling",
+        "on_screen_text": "Eight to twelve friends assigned secret characters",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "magnifying glass over old vintage map",
+        "sound_effect": "clock ticking",
+        "on_screen_text": "Solve an immersive crime before dawn",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "candle flame flickering dark room close up",
+        "sound_effect": "candle flame whoosh",
+        "on_screen_text": "DM BIRTHDAY for remaining weekend slots",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Swap another chaotic Gurgaon bar bill for a private mystery mansion takeover in Greater Noida. \ud83d\udddd\ufe0f Lock in an entire estate overnight for 8 to 12 friends. Live clues, hidden motives, private rooms, and a milestone celebration everyone will talk about for years. DM BIRTHDAY to claim remaining weekend slots before they close. \ud83c\udf82 Greater Noida, Delhi-NCR. Private group bookings only.",
+    "hashtags": [
+      "mysterymansion",
+      "greaternoida",
+      "delhincr",
+      "gurugram",
+      "murdermystery",
+      "staycation",
+      "mysterydinner",
+      "immersiveexperience",
+      "birthdaycelebration",
+      "30thbirthday",
+      "25thbirthday",
+      "delhithingstodo"
+    ]
+  }
+}

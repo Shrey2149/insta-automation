@@ -34,3 +34,5 @@ LICENSE
 README.md
 data/
 work/
+venv/
+output/

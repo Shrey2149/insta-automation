@@ -7,6 +7,7 @@ It's a thin wrapper: the browser triggers the SAME scripts you run by hand
 in background threads and stream their logs to the page.
 """
 import json
+import os
 import subprocess
 import sys
 import threading
@@ -319,5 +320,6 @@ def api_job(jid):
 
 
 if __name__ == "__main__":
-    print("Reel Machine control panel -> http://localhost:5001")
-    app.run(port=5001, debug=False, threaded=True)
+    port = int(os.environ.get("PORT", 5001))
+    print(f"Reel Machine control panel -> http://localhost:{port}")
+    app.run(host="0.0.0.0", port=port, debug=False, threaded=True)

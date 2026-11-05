@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Festival & seasonal specials (Halloween, Christmas, New Year, Diwali, long weekends)",
+    "funnel_stage": "desire",
+    "topic": "Securing the Mansion for the upcoming long weekend before all weekend slots sell out",
+    "occasion_anchor": "Upcoming Long Weekend Getaway",
+    "hook_style": "Urgent Scarcity & Visual Group Reveal",
+    "angle": "Showcasing why locking in a private 12-person mystery staycation in Gurugram for the next long weekend beats waiting in traffic for overbooked Neemrana or Mussoorie resorts.",
+    "target_length_s": 22,
+    "experiment": "Testing an urgent date-bound scarcity hook ('Only 3 long weekend slots left in Gurugram') to measure direct DM conversion rates.",
+    "rationale": "The previous reel underperformed with a 3.3s watch time because defining what the product 'is not' lacks an urgent trigger or emotional payoff. By pivoting to Pillar 7 (Seasonal & Long Weekends) for the Desire stage, we anchor directly to active long-weekend planning for Delhi-NCR residents, leveraging visual group mechanics in Frame 1 and limited-slot urgency to drive immediate booking DMs."
+  },
+  "package": {
+    "hook_text": "Only 3 long weekend slots left in Gurugram",
+    "voiceover_script": "Skip the five hour traffic jam to Mussoorie this long weekend. Instead, gather twelve friends for a private overnight staycation in Gurugram. Step inside an atmospheric dark mansion, unlock hidden clues, and solve a live mystery together. Long weekend dates fill fast. Send this to your crew and DM us to book.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "night traffic blurred red lights rain foggy highway",
+        "sound_effect": "car horns muffled traffic",
+        "on_screen_text": "Skip the 5-hour highway traffic jams...",
+        "duration_s": 4
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dark luxury estate mansion exterior night moody fog",
+        "sound_effect": "wind blowing night rustle",
+        "on_screen_text": "Private mystery mansion staycation in Gurugram",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "holding vintage lantern dark corridor hallway slow motion",
+        "sound_effect": "creaking floorboards footsteps",
+        "on_screen_text": "Unlock secret rooms & live clues with 12 friends",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "candle flame flickering dark vintage desk desk clues",
+        "sound_effect": "fire crackling soft whisper",
+        "on_screen_text": "Solve the mystery before sunrise",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "hands stamping wax seal on letter dark candle light",
+        "sound_effect": "suspense drone low bass",
+        "on_screen_text": "DM @mysterymansion.in to reserve your long weekend",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Swap endless highway traffic for a private murder mystery staycation in Gurugram this long weekend. \ud83d\ude97\ud83d\udd0d\n\nInstead of spending six hours stuck on the hill station highway, lock in an exclusive overnight stay inside a dark atmospheric mansion for up to 12 people. Your group gets the entire property, immersive storylines, and a live mystery to solve overnight.\n\nSlots for the upcoming long weekend fill up fast.\n\nDM us right now to check availability and book your staycation. Located in Gurugram, Delhi-NCR.",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "murdermystery",
+      "mysterystaycation",
+      "immersiveexperience",
+      "longweekendgetaway",
+      "longweekendplans",
+      "delhithingstodo",
+      "weekendvibes",
+      "groupstaycation",
+      "luxurygetaway"
+    ]
+  }
+}

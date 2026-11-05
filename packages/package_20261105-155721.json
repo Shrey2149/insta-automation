@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Bored-of-the-usual (clubs, malls, cafes) contrast angle",
+    "funnel_stage": "awareness",
+    "topic": "Replacing repetitive CyberHub and Sector 29 weekend bar hops with an overnight murder mystery estate",
+    "occasion_anchor": "Weekend Squad Outings in Gurugram / Noida",
+    "hook_style": "Visual Category Contrast",
+    "angle": "If your group is tired of paying for overcrowded bars where you can barely hear each other, Delhi-NCR has an actual overnight murder mystery stay called Mystery Mansion",
+    "target_length_s": 22,
+    "experiment": "Testing a high-friction visual split-screen hook comparing noisy bar chaos directly against Mystery Mansion's mysterious foyer entry in frame 1",
+    "rationale": "The previous reel underperformed on watch time (3.3s) due to a text-heavy hook without immediate visual payoff. To fix retention while driving broad Awareness, we target Pillar 12 (Bored-of-the-usual contrast) using an instant visual contrast hook, clearly naming Mystery Mansion within the first 3 seconds to maximize brand discovery and shares among local weekend organizers."
+  },
+  "package": {
+    "hook_text": "Tired of noisy bars every weekend?",
+    "voiceover_script": "Tired of crowded bars in Cyberhub where you can barely hear each other? Welcome to Mystery Mansion, a real life murder mystery staycation in Delhi N C R. You and your friends get an entire private estate for the night to step into a live mystery, decode hidden clues, and solve a crime before sunrise. Tag your squad!",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "crowded neon bar night pub party crowd",
+        "sound_effect": "muffled party music",
+        "on_screen_text": "Tired of noisy bar hops every weekend?",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dark luxury mansion corridor warm dim lamps",
+        "sound_effect": "creaking wooden door",
+        "on_screen_text": "Delhi-NCR has a real-life Murder Mystery Mansion",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "old leather journal and key dark candlelit desk",
+        "sound_effect": "clock ticking slow",
+        "on_screen_text": "Overnight stay + live immersive storyline",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "shadowy silhouette walking down dark hallway lantern",
+        "sound_effect": "suspense drone low",
+        "on_screen_text": "Decode hidden clues before sunrise",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "single candle flame flickering out darkness",
+        "sound_effect": "whispering wind sound",
+        "on_screen_text": "Tag your squad who needs a new plan",
+        "duration_s": 5.0
+      }
+    ],
+    "caption": "Skip the noisy CyberHub and Sector 29 bars\u2014Delhi-NCR has an actual overnight Murder Mystery Mansion for your squad.\n\nSwap loud drinks for a private estate where your group steps into a dark, immersive thriller. You get the entire mansion for the night to uncover hidden clues and solve the mystery before morning.\n\nTag someone who needs to know this place exists and follow @mysterymansion.in for your next weekend plan.\n\n\ud83d\udccd Gurugram | Noida | Greater Noida",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "noida",
+      "delhincr",
+      "murdermystery",
+      "mysterydinner",
+      "immersiveexperience",
+      "staycation",
+      "weekendgetaway",
+      "groupactivities",
+      "birthdayplan",
+      "delhithingstodo"
+    ]
+  }
+}

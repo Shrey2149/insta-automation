@@ -1,0 +1,70 @@
+{
+  "brief": {
+    "content_pillar": "Corporate team outings & team-building",
+    "funnel_stage": "awareness",
+    "topic": "The Corporate Team Outing That Replaces Boring Hotel Buffets with a Real Mystery Mansion",
+    "occasion_anchor": "Quarterly Corporate Team Outings & Offsites",
+    "hook_style": "POV / Visual Callout Hook",
+    "angle": "Swap predictable corporate dinner buffets for a 14-hour overnight murder mystery mansion takeover in Gurugram",
+    "target_length_s": 22,
+    "experiment": "Testing a location-first text overlay in frame 1 ('Gurugram Corporate Offsite Secret') paired with an immediate visual scene of colleagues unsealing clue envelopes",
+    "rationale": "Last reel underperformed at 3.3s watch time (below 5.2s median) due to a passive, negative comparison hook ('This is not an Escape Room'). To fix this, we pivot to Corporate Team Outings\u2014a fresh pillar not used in recent reels\u2014and anchor to team offsites. We lead immediately with high visual intrigue (collapsing dossiers in a mansion setting) and location callouts to drive brand awareness and shares among work colleagues."
+  },
+  "package": {
+    "hook_text": "Gurugram Corporate Offsite Secret Revealed",
+    "voiceover_script": "Skip the boring hotel buffet for your next corporate team outing. In Gurugram, your team can take over a private murder mystery mansion overnight. Spend fourteen hours deciphering hidden clues, questioning suspects, and solving a crime together. Tag your team lead because everyone needs to know this staycation exists.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "hands opening wax seal letter dark desk",
+        "sound_effect": "paper rustling seal crack",
+        "on_screen_text": "Gurugram Corporate Offsite Secret",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dim candle light vintage mansion hallway night",
+        "sound_effect": "creaking floorboards ambient hum",
+        "on_screen_text": "Ditch predictable hotel buffets",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 3,
+        "search_query": "magnifying glass inspecting old map clues desk",
+        "sound_effect": "clock ticking slow suspense",
+        "on_screen_text": "14-hour overnight mystery takeover",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "silhouetted group of people talking low light mystery",
+        "sound_effect": "whispering voices dark drone",
+        "on_screen_text": "Solve a live crime with your team",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "dark vintage key lying on old table candlelight",
+        "sound_effect": "metal key clink cinematic impact",
+        "on_screen_text": "Tag your work team",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Ditch the dull hotel dinner buffets in Gurugram for a full overnight murder mystery mansion takeover \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\n\nSwap awkward small talk for fourteen hours of live clues, hidden motives, and real detective work with your work team.\n\nTag your team lead or colleagues who need to know this place exists for your next quarterly offsite! \ud83d\udd0d\n\n\ud83d\udccd Gurugram, Delhi-NCR | Follow @mysterymansion.in for unique staycations.",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "noida",
+      "murdermystery",
+      "mysterydinner",
+      "immersiveexperience",
+      "staycation",
+      "corporateoffsite",
+      "teamouting",
+      "teambuilding",
+      "delhithingstodo",
+      "weekendvibes"
+    ]
+  }
+}

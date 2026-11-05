@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Bachelor / bachelorette parties",
+    "funnel_stage": "awareness",
+    "topic": "The Anti-Goa Bachelorette: Discovering Delhi-NCR's Secret Overnight Murder Mystery Estate",
+    "occasion_anchor": "Wedding season bachelor & bachelorette squad planning",
+    "hook_style": "Disruptive comparison / Alternative discovery",
+    "angle": "Exposing an unexpected local alternative to exhausting, expensive Goa trips by revealing that a private overnight murder-mystery estate called Mystery Mansion exists right in Delhi-NCR for 8-12 person wedding squads.",
+    "target_length_s": 22,
+    "experiment": "Testing a 'negative contrast alternative' opener ('Cancel the Goa flights...') paired with instant on-screen group mechanics (8-12 player squad callout in frame 1) to maximize direct WhatsApp group-chat shares.",
+    "rationale": "The previous reel performed above median watch time (6.2s vs 5.4s) by successfully leveraging category contrast ('NOT AN ESCAPE ROOM'). To capitalize on that contrast retention while scaling reach and shares for the awareness stage, we pivot away from generic celebrations to bachelor/bachelorette planning\u2014a high-stakes group coordination occasion with zero recent representation on the feed. By offering an unconventional local discovery and naming Mystery Mansion directly, it provides a strong trigger for viewers to forward the reel into their bridal/groom party group chats without heavy sales friction."
+  },
+  "package": {
+    "hook_text": "Cancel Goa. Bring eight friends here.",
+    "voiceover_script": "Before you book those exhausting Goa flights for your bridal squad, you need to know this exists. Tucked away in Delhi NCR is Mystery Mansion, a private estate where eight to twelve friends spend the night solving an immersive live mystery. Send this to your group chat and follow Mystery Mansion for your next plan.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "vintage suitcase dark luxury room moody",
+        "sound_effect": "heavy thud luggage",
+        "on_screen_text": "Cancel Goa. Bring 8-12 friends here.",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 2,
+        "search_query": "candle flame flickering dark room closeup",
+        "sound_effect": "match lighting candle",
+        "on_screen_text": "A secret overnight estate in Delhi-NCR",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "old letter magnifying glass wooden desk",
+        "sound_effect": "paper rustling softly",
+        "on_screen_text": "Solve a live mystery overnight",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "champagne glasses toast dim moody lighting",
+        "sound_effect": "champagne glasses clinking",
+        "on_screen_text": "The anti-Goa squad celebration",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "dark empty vintage hallway lantern glow",
+        "sound_effect": "suspense drone ambient",
+        "on_screen_text": "Follow @mysterymansion.in",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Skip the chaotic Goa bachelorette: Delhi-NCR has a hidden overnight mystery estate.\n\nInstead of crowded clubs, lock 8 to 12 of your squad inside a private mansion for an overnight detective staycation complete with hidden clues and live intrigue.\n\nTag your wedding squad below and follow @mysterymansion.in to keep this on your radar.\n\n\ud83d\udccd Gurugram & Greater Noida, Delhi-NCR",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "noida",
+      "murdermystery",
+      "staycationdelhi",
+      "thingstodoindelhi",
+      "bacheloretteparty",
+      "bachelorparty",
+      "delhidiaries",
+      "delhithingstodo",
+      "immersiveexperience"
+    ]
+  }
+}

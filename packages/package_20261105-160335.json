@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "How the experience actually works / what a night looks like (educational)",
+    "funnel_stage": "interest",
+    "topic": "The 6 PM to 2 AM Timeline: Step-by-step breakdown of an overnight mystery stay in Gurugram",
+    "occasion_anchor": "Long weekend squad planning",
+    "hook_style": "Hour-by-hour timeline breakdown",
+    "angle": "Visual walkthrough of an 8-12 player murder mystery staycation from check-in and role assignment to clue hunting and final midnight accusation",
+    "target_length_s": 22,
+    "experiment": "Timestamped chapter overlays on screen (6 PM Check-in, 8 PM Secret Brief, 11 PM Murder) to test if structured pacing increases average watch time past the 5.2s median",
+    "rationale": "The last reel underperformed on watch time (3.3s vs 5.2s median) due to a negative defensive hook ('This is not an escape room'). To fix drop-off, this Interest reel uses an engaging hour-by-hour timeline of the 8-12 player game, opening immediately with active player mechanics in Gurugram to drive high completion rates and saves."
+  },
+  "package": {
+    "hook_text": "Inside an overnight mystery staycation",
+    "voiceover_script": "Picture this for your next long weekend. At six p m, eight to twelve of you check into a private mansion in Gurugram. By eight p m, secret character roles are handed out. At eleven p m, a murder occurs inside. You hunt for hidden clues until two a m before revealing the killer. Save this for your squad.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark luxury villa entrance lantern lights night",
+        "sound_effect": "night wind rustling",
+        "on_screen_text": "6:00 PM - Mansion Check-in",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "hand opening vintage wax sealed letter desk",
+        "sound_effect": "paper rustling",
+        "on_screen_text": "8:00 PM - Secret Character Roles",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "candle blowing out dark shadows moody",
+        "sound_effect": "heavy heartbeat drone",
+        "on_screen_text": "11:00 PM - The Crime Unfolds",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "magnifying glass examining old handwritten document desk",
+        "sound_effect": "clock ticking slow",
+        "on_screen_text": "1:00 AM - Searching for Hidden Clues",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "shadowy silhouettes standing around table candlelight thriller",
+        "sound_effect": "gavel thud suspense",
+        "on_screen_text": "2:00 AM - Final Accusation & Reveal",
+        "duration_s": 4.0
+      }
+    ],
+    "caption": "An hour-by-hour look at how an overnight mystery staycation in Gurugram unfolds \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\n\nPerfect for long weekend squad plans. 8 to 12 friends check into a private mansion overnight, receive secret character roles, hunt for physical clues around the house, and figure out whodunit before sunrise.\n\nSave this for your next group plan and comment which character you would play! \ud83d\udd6f\ufe0f\n\nLocation: Gurugram, Delhi-NCR",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "murdermystery",
+      "immersiveexperience",
+      "staycation",
+      "thingstodoindelhi",
+      "longweekendgetaway",
+      "bacheloretteparty",
+      "delhithingstodo",
+      "weekendvibes",
+      "mysterydinner"
+    ]
+  }
+}

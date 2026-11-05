@@ -7,6 +7,7 @@ gives full control over the karaoke look.
 
 build_images() returns [{png, start, end}, ...] for the assembler to overlay.
 """
+import re
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -21,7 +22,7 @@ def _font(size: int) -> ImageFont.FreeTypeFont:
 
 def _wrap(draw, text, font, max_w) -> list[str]:
     lines, cur = [], ""
-    for word in text.split():
+    for word in text.split(" "):   # not split(): that would break on "8 PM"
         trial = f"{cur} {word}".strip()
         if draw.textlength(trial, font=font) <= max_w:
             cur = trial
@@ -50,19 +51,63 @@ def _draw(text, font_size, y_center, out_png,
     img.save(out_png)
 
 
+_NUMS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6",
+         "seven": "7", "eight": "8", "nine": "9", "ten": "10", "eleven": "11",
+         "twelve": "12"}
+_TIME_NUM = re.compile(r"^(\d{1,2}(:\d{2})?|" + "|".join(_NUMS) + r")$", re.I)
+_AMPM = re.compile(r"^([ap])\.?m\.?(\W*)$", re.I)      # "pm", "p.m.", "PM,"
+_M = re.compile(r"^m(\W*)$", re.I)                       # the "m," of a split "p m,"
+
+
+def _merge_times(words):
+    """Turn a spoken time into one caption word: "eight p m," -> "8 PM,".
+
+    Scripts spell times out ("p m") so the voice reads them right, but word by
+    word the chunker could put "P" and "M" on different captions.
+    """
+    out, i = [], 0
+    while i < len(words):
+        w = words[i]
+        nxt = words[i + 1][0] if i + 1 < len(words) else ""
+        nxt2 = words[i + 2][0] if i + 2 < len(words) else ""
+        letter = tail = None
+        if _TIME_NUM.match(w[0]):
+            if m := _AMPM.match(nxt):
+                letter, tail, last = m.group(1), m.group(2), i + 1
+            elif nxt.lower() in ("a", "p") and (m := _M.match(nxt2)):
+                letter, tail, last = nxt, m.group(1), i + 2
+        if letter:
+            num = _NUMS.get(w[0].lower(), w[0])
+            # non-breaking space so _wrap never splits "8" / "PM" across lines
+            out.append((f"{num} {letter.upper()}M{tail}", w[1], words[last][2]))
+            i = last + 1
+        else:
+            out.append(w)
+            i += 1
+    return out
+
+
+def _ends_sentence(w) -> bool:
+    return w[0].rstrip('"\'').endswith((".", "!", "?"))
+
+
 def _chunk_words(words, words_per_chunk):
     """Group words into caption chunks, never crossing a sentence boundary.
 
     A chunk closes at `words_per_chunk` words OR as soon as a word ends a
     sentence (. ! ?), so one caption never mixes the tail of one sentence with
-    the head of the next.
+    the head of the next. A lone last word of a sentence ("OUT.") joins the
+    chunk before it instead of flashing on screen by itself.
     """
     chunks, chunk = [], []
-    for w in words:
+    for w in _merge_times(words):
         chunk.append(w)
-        ends_sentence = w[0].rstrip('"\'').endswith((".", "!", "?"))
-        if len(chunk) >= words_per_chunk or ends_sentence:
-            chunks.append(chunk)
+        if len(chunk) >= words_per_chunk or _ends_sentence(w):
+            if (len(chunk) == 1 and _ends_sentence(w) and chunks
+                    and not _ends_sentence(chunks[-1][-1])):
+                chunks[-1].append(w)
+            else:
+                chunks.append(chunk)
             chunk = []
     if chunk:
         chunks.append(chunk)
@@ -101,8 +146,22 @@ if __name__ == "__main__":  # self-check: no chunk crosses a sentence boundary
     cs = _chunk_words(w, 3)
     for c in cs:
         assert all(not x[0].rstrip('"\'').endswith((".", "!", "?")) for x in c[:-1]), c
-        assert len(c) <= 3, c
+        assert len(c) <= 4, c
     assert [x[0] for x in cs[0]] == ["Lock", "your", "group"]
     assert [x[0] for x in cs[1]] == ["inside", "a", "mystery."]   # closes at the period
     assert [x[0] for x in cs[2]] == ["Gather", "eight", "to"]
+
+    def texts(s):
+        return [" ".join(x[0] for x in c) for c in
+                _chunk_words([(t, i, i + 1) for i, t in enumerate(s.split())], 3)]
+    assert texts("By eight p m, roles are handed out.") == ["By 8\u00a0PM, roles", "are handed out."]
+    assert texts("Hunt until two a m tonight.") == ["Hunt until 2\u00a0AM tonight."]
+    assert texts("Meet at 6:30 p.m. sharp.") == ["Meet at 6:30\u00a0PM sharp."]
+    assert texts("Roles are handed out.") == ["Roles are handed out."]   # no lone "OUT."
+    assert texts("Gather a mob.") == ["Gather a mob."]                   # article "a" untouched
+    assert _merge_times([("two", 1.0, 1.5), ("a", 1.5, 1.7), ("m", 1.7, 2.0)]) == \
+        [("2\u00a0AM", 1.0, 2.0)]                                             # timing spans all three
     print("ok", [[x[0] for x in c] for c in cs])
+    from PIL import Image as _I
+    _d = ImageDraw.Draw(_I.new("RGB", (1, 1)))
+    assert _wrap(_d, "AT 8 PM, SECRET CHARACTER", _font(80), 420)[0].endswith("8 PM,")

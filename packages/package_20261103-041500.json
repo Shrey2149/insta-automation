@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "For thriller, crime-show & detective fans (Sherlock/CID/Money-Heist vibe)",
+    "funnel_stage": "desire",
+    "topic": "Stepping inside a real-life Knives Out mystery: turning your true-crime squad into active suspects for an overnight stay in Noida.",
+    "occasion_anchor": "True Crime Night / Weekend Mystery Movie Alternative",
+    "hook_style": "Pop-Culture Visual Challenge",
+    "angle": "Stop watching murder mysteries on screen when your 8-12 person group can literally inhabit one. Assign secret character envelopes, investigate bloodstains, and catch the murderer in your squad before check-out.",
+    "target_length_s": 22,
+    "experiment": "Testing pop-culture identity targeting ('Knives Out / CID fans') paired with instant suspect dossier visual reveals in Frame 1 to raise retention past the 5.2s median.",
+    "rationale": "The last post underperformed on watch time (3.3s vs 5.2s median) because it used negative definition text ('This is not an escape room') rather than visual excitement. Switching to Content Pillar 10 (Thriller & Detective Fans) directly taps into high-desire pop-culture references (Knives Out/Sherlock), giving true-crime lovers an irresistible emotional payoff and direct motivation to book."
+  },
+  "package": {
+    "hook_text": "Step inside a real Knives Out mystery",
+    "voiceover_script": "Stop watching true crime stories on your screen when you can live inside one. Gather eight to twelve friends for an overnight mansion stay in Noida. Everyone gets a secret character role upon arrival. Search dark hallways for clues and unmask the killer before morning check out. DM us to reserve your date.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark vintage hallway lantern burning dim light",
+        "sound_effect": "suspense drone",
+        "on_screen_text": "Stop watching true crime on screen.",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "antique brass key turning old dark door",
+        "sound_effect": "creaking door",
+        "on_screen_text": "Book an overnight mansion stay in Noida",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "hand holding sealed vintage wax envelope dark",
+        "sound_effect": "paper rustling",
+        "on_screen_text": "Secret character roles assigned on arrival",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "magnifying glass inspecting old map candlelight desk",
+        "sound_effect": "clock ticking",
+        "on_screen_text": "Investigate hidden clues all night",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "silhouetted figure standing in foggy dark room",
+        "sound_effect": "dramatic low bass rise",
+        "on_screen_text": "Unmask the killer in your squad before check-out",
+        "duration_s": 5.0
+      }
+    ],
+    "caption": "Ditch Netflix night and step directly into your own Knives Out thriller in Noida \ud83d\udd75\ufe0f\u200d\u2642\ufe0f Bring your squad of 8-12 for an overnight mystery staycation. You will receive secret character roles, explore a private mansion, and piece together hidden clues overnight. Weekend slots fill up fast! DM us right now to reserve your date. Located in Noida, Delhi-NCR.",
+    "hashtags": [
+      "mysterymansion",
+      "noida",
+      "delhincr",
+      "gurugram",
+      "murdermystery",
+      "mysterystaycation",
+      "immersiveexperience",
+      "thingstodoindelhi",
+      "truecrimecommunity",
+      "weekendgetaway",
+      "delhithingstodo",
+      "noidagram"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Unique / unusual things to do in Delhi-NCR",
+    "funnel_stage": "awareness",
+    "topic": "Delhi-NCR's hidden overnight murder mystery mansion experience",
+    "occasion_anchor": "Weekend Plans in Noida / Delhi-NCR",
+    "hook_style": "Discovery / Secret Reveal",
+    "angle": "Unveiling a secret 10-person private estate in Noida where groups spend the night inside an active crime scene case.",
+    "target_length_s": 22,
+    "experiment": "Testing an instant map-pin visual overlay in frame 1 with sub-location callout to improve 3-second retention.",
+    "rationale": "The previous reel scored below median watch time (3.3s) because its hook relied on text-heavy clarification ('not an escape room') rather than a quick, high-curiosity visual reveal. To fix retention and target a fresh angle, this reel uses the 'Unique / unusual things to do' pillar\u2014which was not used in recent posts\u2014to introduce Mystery Mansion as a brand-new concept in Delhi-NCR with a light awareness CTA."
+  },
+  "package": {
+    "hook_text": "Secret Noida estate you can book overnight",
+    "voiceover_script": "Did you know there is a secret mansion hidden in Noida where you and your friends can spend the night solving an immersive live mystery? You step into a secluded private estate full of hidden clues, dark secrets, and dramatic twists. Tag your crew who needs to know this exists.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "cinematic luxury mansion exterior night moody foggy",
+        "sound_effect": "suspense drone",
+        "on_screen_text": "\ud83d\udccd Noida | Secret Overnight Mansion",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dark vintage hallway wall sconce light dim",
+        "sound_effect": "creaking wooden door",
+        "on_screen_text": "Spend the night inside a live mystery",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "old key vintage desk candle flame flickering",
+        "sound_effect": "fire crackling",
+        "on_screen_text": "Uncover hidden clues and dark secrets",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "magnifying glass antique leather journal desk moody",
+        "sound_effect": "whispering wind",
+        "on_screen_text": "A ten-person private staycation experience",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "rain glass window night moody dark room",
+        "sound_effect": "rain thunder",
+        "on_screen_text": "Tag your crew for weekend plans",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Secret 10-person private estate hidden in Noida for an overnight murder mystery staycation! \ud83d\udccd\n\nForget ordinary weekend plans in Delhi-NCR. Step inside a real private mansion where your group spends the night unraveling clues, unmasking hidden motives, and living through an interactive mystery.\n\nTag the friends you would bring along for this secret staycation! \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\n\n\ud83d\udccd Noida / Greater Noida / Gurugram | @mysterymansion.in",
+    "hashtags": [
+      "mysterymansion",
+      "noida",
+      "greaternoida",
+      "delhincr",
+      "murdermystery",
+      "mysterydinner",
+      "immersiveexperience",
+      "staycation",
+      "thingstodoindelhi",
+      "weekendplans",
+      "uniqueexperiences",
+      "delhithingstodo"
+    ]
+  }
+}

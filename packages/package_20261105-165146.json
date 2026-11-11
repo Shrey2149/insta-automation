@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "College & student groups, hostel squads",
+    "funnel_stage": "interest",
+    "topic": "How a 10-person hostel squad splits cost and plays an overnight murder mystery in Greater Noida",
+    "occasion_anchor": "End of semester exams & college squad getaway",
+    "hook_style": "Cost-split curiosity + visual dossier reveal",
+    "angle": "Step-by-step breakdown of secret role assignments, room-by-room clue hunting, and affordable per-head split for 10 college friends",
+    "target_length_s": 22,
+    "experiment": "Testing visual on-screen per-head cost calculator tag in frame 1 to lift watch time above median",
+    "rationale": "The last reel underperformed at 3.3s watch time because comparing to escape rooms lacked strong mechanic retention. We switch to the unaddressed College & Student squads pillar in the least-represented Interest stage, breaking down exact player mechanics and cost-split to drive saves."
+  },
+  "package": {
+    "hook_text": "Ten friends split a mystery mansion night",
+    "voiceover_script": "Finished your semester exams? Gather ten friends and take over a private mansion in Greater Noida for an overnight murder mystery. Upon arrival, everyone gets secret character roles. Explore moody rooms, decode hidden clues, and split the mansion cost ten ways. Save this post and tag your college squad now.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "hand holding magnifying glass over old vintage letter dark room",
+        "sound_effect": "paper rustling dark hum",
+        "on_screen_text": "10 friends split 1 private mystery mansion",
+        "duration_s": 4
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dramatic low light glowing wax seal on vintage envelope",
+        "sound_effect": "suspense drone",
+        "on_screen_text": "Secret character roles assigned on arrival",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "flashlight beam searching dim vintage wooden hallway",
+        "sound_effect": "footsteps creeping",
+        "on_screen_text": "Search mansion rooms to uncover hidden clues",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "candle flame flickering moody dark interior close up",
+        "sound_effect": "clock ticking",
+        "on_screen_text": "Solve the mystery before morning",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "old iron key turning in antique lock dark moody",
+        "sound_effect": "key turning lock click",
+        "on_screen_text": "Split the cost 10 ways \u2022 Save for your squad",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Post-exam plans unlocked: take over an entire mystery mansion in Greater Noida with your ten-person college squad.\nForget standard weekend trips. You get an overnight stay, secret character assignments, and a private mansion to investigate room by room. Splitting the stay ten ways makes it super affordable for student groups.\nSave this reel for your post-exam squad getaway and comment who in your group would be the prime suspect!\nLocated in Greater Noida, Delhi-NCR.",
+    "hashtags": [
+      "mysterymansion",
+      "greaternoida",
+      "delhincr",
+      "murdermystery",
+      "mysterydinner",
+      "immersiveexperience",
+      "staycation",
+      "hostellife",
+      "collegegetaway",
+      "squadplans",
+      "delhithingstodo",
+      "weekendvibes"
+    ]
+  }
+}

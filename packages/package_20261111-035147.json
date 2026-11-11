@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "College & student groups, hostel squads",
+    "funnel_stage": "desire",
+    "topic": "Graduation and end-of-semester hostel squad farewell staycation in Noida",
+    "occasion_anchor": "Graduation & semester-end squad farewells",
+    "hook_style": "Emotional FOMO and squad urgency hook",
+    "angle": "Before your college crew splits across different cities for post-grad jobs, lock yourselves inside a private murder mystery mansion in Noida for one final unscripted night where someone gets framed for 'murder'.",
+    "target_length_s": 22,
+    "experiment": "Testing an emotional farewell FOMO hook combined with immediate on-screen group mechanics (8-12 players) to drive DM bookings.",
+    "rationale": "The previous post dropped to a 3.3s watch time because defining what the stay is NOT ('not an escape room') lacked visual payoff and high-stakes context. We fix this by shifting to unused Pillar 6 (College & hostel squads) with an emotional farewell urgency anchor. Displaying 8-12 players and Noida visually in Frame 1 establishes clear group mechanics instantly, fixing retention while fueling desire and booking DMs."
+  },
+  "package": {
+    "hook_text": "Before your college squad splits forever...",
+    "voiceover_script": "Before your college squad moves to different cities for work, do one last unforgettable night together. Lock eight to twelve of your best friends inside a private mansion in Noida. Live out a real murder mystery where someone gets framed. Send this to your squad and DM us to lock your dates.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "group silhouette dark moody room vintage aesthetic",
+        "sound_effect": "clock ticking",
+        "on_screen_text": "Before your hostel squad splits...",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 2,
+        "search_query": "candle flickering dark mansion hallway vintage",
+        "sound_effect": "fire crackling",
+        "on_screen_text": "8-12 friends. 1 private mansion in Noida.",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "old envelope and key on dark wooden table",
+        "sound_effect": "paper rustling",
+        "on_screen_text": "One last unscripted night together.",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "rain on glass window dark night lantern",
+        "sound_effect": "rain thunder",
+        "on_screen_text": "Someone in your crew gets framed...",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "vintage key in lock dark door opening",
+        "sound_effect": "suspense drone",
+        "on_screen_text": "DM 'FAREWELL' to reserve your night",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Before your hostel crew splits across different cities, plan the ultimate final farewell staycation in Noida \ud83d\udd75\ufe0f\u200d\u2642\ufe0f Gather 8 to 12 of your closest friends for an overnight stay at Mystery Mansion where someone gets framed for murder. Weekend dates for semester end farewells are filling up fast. DM us FAREWELL right now to reserve your private mansion! \ud83d\udccd Noida | Gurugram | Delhi-NCR",
+    "hashtags": [
+      "mysterymansion",
+      "noida",
+      "delhincr",
+      "murdermystery",
+      "staycation",
+      "immersiveexperience",
+      "thingstodoindelhi",
+      "farewellsquad",
+      "hostellife",
+      "collegefarewell",
+      "graduationstaycation",
+      "noidadiaries"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Corporate team outings & team-building",
+    "funnel_stage": "awareness",
+    "topic": "Introducing Delhi-NCR's first overnight corporate team-building mansion retreat in Gurugram where colleagues spend the night solving a interactive murder mystery",
+    "occasion_anchor": "Quarterly Corporate Offsite & Team Outing",
+    "hook_style": "Micro-Location Discovery Hook",
+    "angle": "Revealing that instead of standard hotel conference rooms or generic resort team-building, Gurugram now has a dedicated overnight villa where corporate teams become detectives for 12 hours",
+    "target_length_s": 22,
+    "experiment": "Testing corporate offsite framing paired with an immediate frame-1 location badge ('Gurugram') to boost initial retention above the 5.2s account median.",
+    "rationale": "The previous post scored only 3.3s watch time due to a slow text-heavy text hook explaining what it isn't rather than showing immediate mystery action. To fix this, we pivot to an unused pillar (Corporate team outings), lead visually with 8-10 people inspecting a crime file case in frame 1, and execute an Awareness-stage discovery angle with a casual tagging CTA to drive viral team-chat shares."
+  },
+  "package": {
+    "hook_text": "Gurugram has a secret corporate retreat venue",
+    "voiceover_script": "Tired of boring hotel conference rooms for your corporate offsite? Gurugram now has an overnight mansion retreat where your team spends twelve hours solving a real live murder mystery. Clues hidden in plain sight, hidden motives, and non stop teamwork. Tag your team lead who needs to see this for your next retreat.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dimly lit luxury mansion living room night",
+        "sound_effect": "suspense drone",
+        "on_screen_text": "Gurugram's secret corporate retreat venue",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "vintage desk leather notebook fountain pen dark room",
+        "sound_effect": "whispering wind",
+        "on_screen_text": "Ditch standard conference rooms & generic resorts",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "shadowy figure walking down dark mansion corridor",
+        "sound_effect": "creaking wooden floorboards",
+        "on_screen_text": "Twelve hours of live interactive murder mystery",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "old brass key turning in vintage lock close up",
+        "sound_effect": "key turning lock",
+        "on_screen_text": "Uncover hidden clues & secret motives together",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "candle flame flickering dark moody vintage room",
+        "sound_effect": "fire crackling soft",
+        "on_screen_text": "Tag your team lead to change your offsite plans",
+        "duration_s": 5.0
+      }
+    ],
+    "caption": "Skip the standard hotel conference room\u2014Gurugram just got an overnight murder mystery mansion built for corporate offsites \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\n\nSwap predictable trust falls for 12 hours of live detective work, secret clues, and private luxury villa stays with your team.\n\nTag your team lead or colleague who needs to plan your next quarterly retreat!\n\nLocated in Gurugram, Noida, and Greater Noida (Delhi-NCR). Follow @mysterymansion.in to discover more.",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "noida",
+      "murdermystery",
+      "immersiveexperience",
+      "staycation",
+      "thingstodoindelhi",
+      "corporateoffsite",
+      "teambuilding",
+      "delhithingstodo",
+      "weekendvibes"
+    ]
+  }
+}

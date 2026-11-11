@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Bored-of-the-usual (clubs, malls, cafes) contrast angle",
+    "funnel_stage": "awareness",
+    "topic": "Swapping predictable weekend cafe-hopping in Cyber Hub for a real-life murder mystery staycation in Gurugram",
+    "occasion_anchor": "Upcoming weekend plans with friends",
+    "hook_style": "Category Contrast Hook",
+    "angle": "Contrasting routine Cyber Hub cafe outings with the discovery of Mystery Mansion\u2014a private Gurugram estate where your squad spends the night solving a immersive murder crime.",
+    "target_length_s": 22,
+    "experiment": "Testing a visual split-contrast opener (monotonous cafe B-roll rapidly transitioning into a dimly lit mansion clue box reveal) to boost 3-second retention past the account's 5.2s median.",
+    "rationale": "The previous reel missed the 5.2s watch time median (landing at 3.3s) because its text-heavy escape-room comparison lacked immediate visual intrigue. This brief fixes retention by opening with a high-contrast visual hook that taps into Pillar 12 (Bored-of-the-usual), introducing @mysterymansion.in early as a broad awareness reveal without heavy sales pressure."
+  },
+  "package": {
+    "hook_text": "Cancel your usual Cyber Hub weekend plans",
+    "voiceover_script": "Still heading to the same crowded cafe in Cyber Hub this weekend? Swap those predictable drinks for a private estate in Gurugram. At Mystery Mansion, your squad stays overnight to solve a live murder mystery. Clues are hidden in every room. Tag a friend who needs to know this exists.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "neon light dimly lit cafe table espresso glass",
+        "sound_effect": "cafe chatter background",
+        "on_screen_text": "Bored of cafe hopping?",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dark mansion corridor vintage wall lantern light",
+        "sound_effect": "suspense drone low hum",
+        "on_screen_text": "A private mansion in Gurugram",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 3,
+        "search_query": "candle flame flickering dark room close up",
+        "sound_effect": "fire crackling soft",
+        "on_screen_text": "Overnight stay live crime mystery",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "old desk magnifying glass clues letter dark",
+        "sound_effect": "clock ticking slow",
+        "on_screen_text": "Clues hidden in every corner",
+        "duration_s": 5.0
+      },
+      {
+        "scene_number": 5,
+        "search_query": "foggy dark villa exterior night lights silhouette",
+        "sound_effect": "dramatic deep boom tone",
+        "on_screen_text": "Mystery Mansion Gurugram",
+        "duration_s": 5.0
+      }
+    ],
+    "caption": "Ditch the usual Cyber Hub cafe routine in Gurugram for something cinematic this weekend. \ud83d\udd75\ufe0f\u200d\u2642\ufe0f Mystery Mansion is a private overnight estate where your squad steps into a live murder mystery thrill. Uncover hidden clues and spend the night piecing together the story. Tag someone who needs to know this exists! Located in Gurugram, Delhi-NCR.",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "noida",
+      "murdermystery",
+      "immersiveexperience",
+      "staycation",
+      "thingstodoindelhi",
+      "weekendgetaway",
+      "birthdayplan",
+      "delhithingstodo",
+      "weekendvibes"
+    ]
+  }
+}

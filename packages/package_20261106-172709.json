@@ -1,0 +1,70 @@
+{
+  "brief": {
+    "content_pillar": "Behind-the-scenes: characters, clues, the mansion itself",
+    "funnel_stage": "interest",
+    "topic": "How game masters set up physical clues and secret safes across the Noida mansion before guests arrive",
+    "occasion_anchor": "Weekend Staycation Prep",
+    "hook_style": "Behind-the-curtain process hook",
+    "angle": "Revealing hidden prop mechanics and secret lock combinations built into the mansion to give viewers a tangible look at game immersion",
+    "target_length_s": 24,
+    "experiment": "Testing behind-the-scenes process footage with on-screen visual clues to push average watch time past the 5.2s channel median",
+    "rationale": "The previous reel underperformed on watch time (3.3s) because abstract text comparisons ('not an escape room') failed to visually hook viewers. Switching to the unused Behind-the-Scenes pillar in the under-represented Interest stage replaces abstract claims with high-curiosity physical clue reveals in Noida, driving both watch time and saves."
+  },
+  "package": {
+    "hook_text": "How we hide clues inside the mansion",
+    "voiceover_script": "Three hours before your group arrives at the mansion, our team sets up the live experience. Every bookshelf, secret safe, and locked drawer holds a piece of the story. We test combinations and hide physical clues throughout the house. By the time you check in, the mystery is ready. Save this for your next Noida staycation.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "hands turning vintage lock on wooden door dark moody",
+        "sound_effect": "lock clicking sound",
+        "on_screen_text": "3 hours before guests arrive...",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "hand placing secret letter inside vintage bookshelf dark flickering light",
+        "sound_effect": "book sliding shelf",
+        "on_screen_text": "Hiding physical clues in plain sight",
+        "duration_s": 5.0
+      },
+      {
+        "scene_number": 3,
+        "search_query": "close up dialing metal safe combination lock dark interior",
+        "sound_effect": "safe dial turning",
+        "on_screen_text": "Setting custom combinations across the mansion",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "candlelight illuminating old mystery map on vintage wooden table",
+        "sound_effect": "fire crackling low",
+        "on_screen_text": "Every corner becomes part of your story",
+        "duration_s": 5.0
+      },
+      {
+        "scene_number": 5,
+        "search_query": "dark empty luxury hallway vintage wall lanterns moody fog",
+        "sound_effect": "suspense drone ambient",
+        "on_screen_text": "Ready for your overnight mystery stay?",
+        "duration_s": 5.0
+      }
+    ],
+    "caption": "Ever wondered how a real overnight murder mystery gets prepared in Noida? \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\n\nBefore your group checks into Mystery Mansion, our game masters spend hours hiding secret codes, locks, and physical evidence across the entire venue. You and your friends step straight into an immersive investigation that lasts all night.\n\nSave this post for your next group weekend plan and comment which friend would find the first clue!\n\n\ud83d\udccd Noida | Gurugram | Greater Noida | Delhi-NCR",
+    "hashtags": [
+      "mysterymansion",
+      "noida",
+      "delhincr",
+      "murdermystery",
+      "immersiveexperience",
+      "mysterydinner",
+      "staycation",
+      "thingstodoindelhi",
+      "weekendgetaway",
+      "birthdayplan",
+      "bacheloretteparty",
+      "delhithingstodo",
+      "noidagram"
+    ]
+  }
+}

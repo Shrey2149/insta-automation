@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Festival & seasonal specials (Halloween, Christmas, New Year, Diwali, long weekends)",
+    "funnel_stage": "awareness",
+    "topic": "Upcoming long weekend staycation option: discovering Mystery Mansion, a real-life immersive murder mystery villa in Noida/Gurugram",
+    "occasion_anchor": "Upcoming Long Weekend / Holiday Planning",
+    "hook_style": "Geographic Occasion Alert",
+    "angle": "Skip the 8-hour mountain traffic gridlock this upcoming long weekend\u2014there is a real-life murder mystery mansion stay called Mystery Mansion hiding right in Delhi-NCR where your squad gets locked in for 24 hours to solve a crime.",
+    "target_length_s": 22,
+    "experiment": "Testing a micro-location urgency hook (Delhi-NCR long weekend traffic contrast) against previous generic category comparison hooks to improve initial 3-second retention.",
+    "rationale": "The previous reel suffered a drop in average watch time (3.3s) because it led with negative definition ('This is not a mystery room...') without an immediate relatable hook. By shifting to Pillar 7 (Long Weekend / Seasonal Specials) and anchoring to upcoming holiday travel pain points, we create immediate relevance. Including explicit micro-location callouts (Noida/Gurugram) in frame 1 and introducing 'Mystery Mansion' clearly fulfills awareness goals while driving shares among friend groups planning holiday trips."
+  },
+  "package": {
+    "hook_text": "Skip long weekend traffic gridlock this holiday",
+    "voiceover_script": "Skip the eight hour mountain traffic gridlock this upcoming long weekend. Hiding right here in Delhi N C R is Mystery Mansion, a real life murder mystery staycation villa. Your whole group gets locked in overnight to solve a dark live mystery together. Tag your friends who need to know this exists.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "car headlights in highway rain traffic night dark moody",
+        "sound_effect": "highway traffic ambience",
+        "on_screen_text": "Skip the 8-hour mountain traffic gridlock",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dark moody vintage villa exterior night fog candles",
+        "sound_effect": "wind howling dark ambient drone",
+        "on_screen_text": "Mystery Mansion exists right in Delhi-NCR",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "magnifying glass on old dusty manuscript dark desk",
+        "sound_effect": "mysterious paper rustle",
+        "on_screen_text": "A real-life overnight murder mystery villa",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "candle flame flickering dark moody vintage corridor shadows",
+        "sound_effect": "clock ticking slow suspense",
+        "on_screen_text": "Locked in for 24 hours to solve a mystery",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "rain dripping on dark glass window night lantern reflections",
+        "sound_effect": "rain on glass thunder",
+        "on_screen_text": "Tag your squad for the ultimate long weekend staycation",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Skip the 8-hour highway gridlock to the hills this upcoming long weekend, Mystery Mansion is Delhi-NCR's best kept staycation secret \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\n\nInstead of spending your holiday stuck in bumper-to-bumper traffic, lock your squad into a private murder mystery mansion in Noida and Gurugram for an overnight immersive detective experience.\n\nTag someone who needs to know this place exists for your next squad trip!\n\n\ud83d\udccd Locations: Gurugram & Noida, Delhi-NCR",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "noida",
+      "delhincr",
+      "murdermystery",
+      "mysterydinner",
+      "immersiveexperience",
+      "staycation",
+      "thingstodoindelhi",
+      "longweekendgetaway",
+      "delhithingstodo",
+      "weekendvibes"
+    ]
+  }
+}

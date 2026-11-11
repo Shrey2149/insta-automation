@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Family gathering / reunion",
+    "funnel_stage": "awareness",
+    "topic": "Multi-generational family reunion staycation: Replacing traditional hotel buffets with an interactive mystery villa takeover",
+    "occasion_anchor": "Family Reunions & Milestone Celebrations",
+    "hook_style": "Visual Proof / Category Disruptor",
+    "angle": "Showcase three generations (from young cousins to grandparents) unsealing case files around a luxury private estate dining table in Noida, contrasting static family dinners with an immersive murder mystery staycation.",
+    "target_length_s": 22,
+    "experiment": "On-screen interactive riddle visual overlay in frame 1 to force immediate visual friction and boost retention past 5 seconds",
+    "rationale": "The previous reel underperformed with a 3.3s watch time because abstract text-based category comparisons ('This is not a mystery room') failed to hook viewers visually or emotionally. To fix this, we rotate to an unexploited pillar (Family Gathering / Reunion), anchor to multi-generational family events, and lead immediately with clear group mechanics in Frame 1 to re-engage viewers."
+  },
+  "package": {
+    "hook_text": "Can three generations solve one mystery?",
+    "voiceover_script": "Ditch the usual hotel dinner for your next family reunion. At Mystery Mansion in Delhi N C R, your entire family takes over a private villa for an overnight live mystery staycation. From teenagers to grandparents, everyone works together decoding secrets and uncovering hidden clues. Tag your family so they know this exists.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark vintage dining table candle light dimly lit",
+        "sound_effect": "fire crackling",
+        "on_screen_text": "RIDDLE: Who held the key at midnight?",
+        "duration_s": 4
+      },
+      {
+        "scene_number": 2,
+        "search_query": "hands examining old letter vintage wooden table",
+        "sound_effect": "paper rustling",
+        "on_screen_text": "Ditch traditional hotel buffets in Noida",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "dark hallway luxury mansion vintage lantern shadows",
+        "sound_effect": "creaking floorboard",
+        "on_screen_text": "Take over a private mansion overnight",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "old ornate brass key placed on wooden desk",
+        "sound_effect": "metallic clink",
+        "on_screen_text": "Three generations solving one live mystery",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "vintage pendulum clock ticking dark moody room",
+        "sound_effect": "clock ticking",
+        "on_screen_text": "Tag your family to discover Mystery Mansion",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Ditch predictable family dinners in Delhi-NCR for an immersive mansion takeover. \ud83d\udd0d\n\nGather three generations under one roof in Noida or Gurugram. Spend the night decoding clues, uncovering secrets, and solving a live mystery together over dinner.\n\nTag your family group chat so everyone knows this exists!\n\nLocation: Mystery Mansion \u2014 Gurugram, Noida & Greater Noida.",
+    "hashtags": [
+      "mysterymansion",
+      "noida",
+      "gurugram",
+      "delhincr",
+      "murdermystery",
+      "immersiveexperience",
+      "staycation",
+      "thingstodoindelhi",
+      "familyreunion",
+      "milestonebirthday",
+      "delhithingstodo",
+      "weekendvibes"
+    ]
+  }
+}

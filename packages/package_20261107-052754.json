@@ -1,0 +1,70 @@
+{
+  "brief": {
+    "content_pillar": "Couples' date night / anniversary",
+    "funnel_stage": "desire",
+    "topic": "Upgrading a standard anniversary dinner to an overnight double-date murder mystery villa stay in Noida",
+    "occasion_anchor": "Anniversaries & Milestone Double-Dates",
+    "hook_style": "Visual Contrast & High-Intent Urgency",
+    "angle": "Showing how four friends turn an anniversary night into an immersive murder mystery staycation, giving couples an unforgettable celebration reason to book this weekend",
+    "target_length_s": 22,
+    "experiment": "Testing double-date anniversary positioning with an immediate DM CTA to measure high-intent booking conversions",
+    "rationale": "The last reel scored below median watch time (3.3s) due to dry category explanation ('not an escape room'). Shifting to the unused Couples/Anniversary pillar with double-date mechanics and Noida micro-location creates emotional payoff and FOMO for immediate weekend bookings."
+  },
+  "package": {
+    "hook_text": "Ditch standard anniversary dinners this weekend",
+    "voiceover_script": "Still booking the same quiet dinner for your anniversary? Upgrade your next double date to a secret overnight mystery villa in Noida. You and three friends get a private mansion, vintage clues, and a killer loose before morning. Slots for this weekend are almost gone. Send this to your partner and direct message us to claim your date night now.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "candle burning on dark restaurant table cinematic",
+        "sound_effect": "candle flame crackle",
+        "on_screen_text": "Standard anniversary dinners are officially outdated.",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 2,
+        "search_query": "moody dark luxury villa exterior lantern night",
+        "sound_effect": "night crickets wind",
+        "on_screen_text": "Take your double date to a private Noida mansion.",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "magnifying glass on old vintage letter dark room",
+        "sound_effect": "clock ticking slow",
+        "on_screen_text": "An overnight stay where someone is hiding a secret.",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "four friends silhouettes drinking wine dark room",
+        "sound_effect": "wine glasses clinking",
+        "on_screen_text": "Unravel clues and catch the culprit before checkout.",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "shadowy figure walking down dark vintage corridor lantern",
+        "sound_effect": "suspense drone rise",
+        "on_screen_text": "DM us now to lock in your Noida stay.",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Ditch predictable restaurant dates for an immersive overnight mystery staycation in Noida \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\n\nTurn your anniversary or milestone double-date into an unforgettable overnight thriller. You and your crew get exclusive access to a private mansion, cinematic clues, and a mystery to solve together before checkout.\n\nWeekend slots in Noida sell out fast! Send us a DM right now with your dates to lock in your mansion stay. \ud83d\udd6f\ufe0f\n\nLocation: Noida, Delhi-NCR. DM to book.",
+    "hashtags": [
+      "mysterymansion",
+      "noida",
+      "delhincr",
+      "noidadiaries",
+      "murdermystery",
+      "mysterystaycation",
+      "immersiveexperience",
+      "staycationdelhi",
+      "anniversarygift",
+      "doubledate",
+      "dateideasdelhi",
+      "delhithingstodo",
+      "noidagram"
+    ]
+  }
+}

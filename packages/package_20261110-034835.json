@@ -1,0 +1,70 @@
+{
+  "brief": {
+    "content_pillar": "Bachelor / bachelorette parties",
+    "funnel_stage": "desire",
+    "topic": "Planning an exclusive overnight murder mystery lockdown in Gurugram as the ultimate bachelor or bachelorette celebration before the wedding day",
+    "occasion_anchor": "Bachelorette / Bachelor Party",
+    "hook_style": "FOMO / High-Stakes Occasion",
+    "angle": "Showcase the best man or maid of honor surprising the bride/groom with a private 10-person mystery villa stay where guests receive confidential character files upon check-in. Highlight private catering, secret clues, and limited weekend slots to drive immediate booking DMs.",
+    "target_length_s": 22,
+    "experiment": "Testing a high-urgency DM CTA prompt ('DM BASH for available dates') combined with pre-check-in clue reveal footage to measure direct lead generation.",
+    "rationale": "The previous reel underperformed at 3.3s watch time because it relied on a dry, negative definition ('This is not an escape room...') rather than leading with an emotional occasion or visual intrigue. We are fixing this by focusing on Bachelor/Bachelorette parties\u2014a high-intent occasion with high group-booking value. We incorporate craft rules by displaying 8-10 players in frame 1 alongside a clear Gurugram micro-location overlay."
+  },
+  "package": {
+    "hook_text": "Skip generic bachelorettes. Book this mystery mansion.",
+    "voiceover_script": "Planning the ultimate bachelor or bachelorette surprise in Gurugram? Skip the standard club night and lock ten friends inside a private mystery mansion. Your group gets secret character assignments, private catering, and an overnight murder mystery to solve before sunrise. Weekend slots fill up fast. Send us a message now to claim your date.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark luxury villa driveway night candles cinematic",
+        "sound_effect": "night crickets wind",
+        "on_screen_text": "Skip the usual bachelor party.",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 2,
+        "search_query": "hands opening wax sealed envelope dark desk",
+        "sound_effect": "paper rustling background",
+        "on_screen_text": "Private mystery mansion stay in Gurugram",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "candlelit dining table wine glasses dark room",
+        "sound_effect": "glass clinking soft chatter",
+        "on_screen_text": "Secret character roles and gourmet catering",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "magnifying glass over old handwritten note dark desk",
+        "sound_effect": "clock ticking slow",
+        "on_screen_text": "Solve the overnight thriller together",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "vintage desk lantern dim lighting flickering",
+        "sound_effect": "suspense drone low pitch",
+        "on_screen_text": "DM BASH for open dates",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Planning a bachelor or bachelorette bash in Gurugram? Turn your celebration into a private overnight murder mystery mansion lockdown. \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\n\nSurprise the bride or groom with an exclusive villa stay for up to 10 guests. Check in, receive secret character roles, enjoy private catering, and unmask the killer before morning.\n\nLimited weekend dates available this season. DM BASH to check open dates and reserve your stay. \ud83d\udddd\ufe0f\n\nLocation: Gurugram, Delhi-NCR",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "noida",
+      "murdermystery",
+      "mysterystay",
+      "immersiveexperience",
+      "staycation",
+      "thingstodoindelhi",
+      "bacheloretteparty",
+      "bachelorparty",
+      "weddingcelebration",
+      "gurugramdiaries"
+    ]
+  }
+}

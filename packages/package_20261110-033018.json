@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Birthday celebrations",
+    "funnel_stage": "awareness",
+    "topic": "Hosting an overnight murder mystery birthday lockdown at a private villa in Gurugram",
+    "occasion_anchor": "Upcoming Milestone Birthdays in Delhi-NCR",
+    "hook_style": "Curiosity & Local Discovery",
+    "angle": "Awareness reveal showing that Mystery Mansion exists in Gurugram as a private overnight murder mystery staycation destination for birthday groups.",
+    "target_length_s": 22,
+    "experiment": "Testing an on-screen geographic map tag in frame 1 alongside immediate physical clue interaction to lift 3-second retention above 5 seconds.",
+    "rationale": "The last reel scored only 3.3s watch time because it opened with negative clarification phrasing ('This is not a mystery room'). To fix this, we switch to an unused pillar (Birthday celebrations) and lead with a clear visual discovery angle that explicitly introduces Mystery Mansion as a real overnight destination, driving awareness and instant geographic relevance."
+  },
+  "package": {
+    "hook_text": "A secret murder mystery villa in Gurugram?",
+    "voiceover_script": "Did you know there is a real murder mystery mansion hidden right inside Gurugram? For your next big birthday, you and your crew can lock yourselves inside a private villa overnight to unravel a dark mystery. Share this with someone planning a milestone birthday, and follow Mystery Mansion to keep this secret spot on your radar.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "hands unfolding vintage map on dark desk",
+        "sound_effect": "paper rustling",
+        "on_screen_text": "Gurugram has a secret murder mystery mansion",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "dark empty vintage hallway lamp flickering moody",
+        "sound_effect": "creaking door",
+        "on_screen_text": "An overnight staycation turned crime scene",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "old letter and magnifying glass on wooden desk candle",
+        "sound_effect": "clock ticking",
+        "on_screen_text": "Solve secret clues with your birthday crew",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "hooded figure walking dark foggy corridor night",
+        "sound_effect": "suspense drone",
+        "on_screen_text": "Who among you is the real killer",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "candle flame flickering dark room close up",
+        "sound_effect": "fire crackling",
+        "on_screen_text": "Tag a friend who needs to know this exists",
+        "duration_s": 5.0
+      }
+    ],
+    "caption": "Did you know Gurugram hosts a real-life overnight murder mystery mansion for birthday groups? \ud83d\udd75\ufe0f\u200d\u2642\ufe0f Lock yourselves inside a private moody villa, uncover hidden clues, and solve the crime before sunrise with your closest friends. Follow @mysterymansion.in and tag someone planning their next milestone birthday in Delhi-NCR! \ud83d\udccd Gurugram, Delhi-NCR",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "noida",
+      "murdermystery",
+      "mysterydinner",
+      "immersiveexperience",
+      "staycation",
+      "birthdayplan",
+      "milestonebirthday",
+      "birthdayideas",
+      "delhithingstodo"
+    ]
+  }
+}

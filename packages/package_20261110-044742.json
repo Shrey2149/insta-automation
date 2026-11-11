@@ -1,0 +1,70 @@
+{
+  "brief": {
+    "content_pillar": "For thriller, crime-show & detective fans (Sherlock/CID/Money-Heist vibe)",
+    "funnel_stage": "desire",
+    "topic": "Live inside a real-life crime thriller: 8-12 friends, 1 private Gurugram villa, 1 night to catch the killer among you",
+    "occasion_anchor": "Weekend crime-thriller binge session",
+    "hook_style": "High-stakes scenario / Roleplay immersion contrast",
+    "angle": "Stop watching CID and Crime Patrol on TV\u2014lock your 10-person squad in a Gurugram mansion to physically solve a staged murder before sunrise.",
+    "target_length_s": 22,
+    "experiment": "Testing crime-show fandom trigger framing ('Tag your group's self-proclaimed Sherlock') to drive immediate DM booking conversions.",
+    "rationale": "The last reel underperformed on watch time (3.3s vs 5.2s median) due to a passive comparison hook ('This is not an escape room'). To fix watch time and capture Desire, we target thriller and detective show fans directly with high visual tension in frame 1 showing clue files, red string boards, and 8-12 players in character alongside clear Gurugram location mechanics, ending with an urgent booking CTA."
+  },
+  "package": {
+    "hook_text": "Stop watching crime shows on TV",
+    "voiceover_script": "Stop bingeing crime shows on TV and actually live inside one. Gather eight to twelve friends in a private Gurugram mansion for an overnight mystery. One of you is the killer, and you have until sunrise to solve it. Tag your group's self-proclaimed Sherlock and DM us now to book your weekend stay.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark room flickering candle cinematic moody close up",
+        "sound_effect": "candle fire crackling",
+        "on_screen_text": "Stop watching crime shows on TV",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "shadowy figure walking down luxury villa hallway night",
+        "sound_effect": "footsteps echoing corridor",
+        "on_screen_text": "Live one for real in Gurugram",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "vintage typewriter magnifying glass old desk cinematic lighting",
+        "sound_effect": "clock ticking slow tension",
+        "on_screen_text": "8 to 12 friends, 1 overnight mystery",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "friends whispering secret in dim dimly lit room",
+        "sound_effect": "suspense drone sound",
+        "on_screen_text": "Catch the killer before sunrise",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "vintage key locking heavy wooden door moody shadows",
+        "sound_effect": "heavy key locking door",
+        "on_screen_text": "Tag your Sherlock & DM to book",
+        "duration_s": 5.0
+      }
+    ],
+    "caption": "Swap your weekend thriller binge for a real live mystery staycation in Gurugram. Bring your 8 to 12 person squad to a private mansion, step into character, and catch the killer among you before morning. Perfect for birthdays, group getaways, and die-hard CID or Sherlock fans. DM us now to reserve your night before slots fill up! \ud83d\udccd Gurugram, Noida, Delhi-NCR",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "noida",
+      "murdermystery",
+      "immersiveexperience",
+      "staycation",
+      "mysterydinner",
+      "birthdayplans",
+      "weekendgetaway",
+      "crimefiction",
+      "delhithingstodo",
+      "gurugramdiaries"
+    ]
+  }
+}

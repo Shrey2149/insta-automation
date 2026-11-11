@@ -1,0 +1,62 @@
+{
+  "brief": {
+    "content_pillar": "How the experience actually works / what a night looks like (educational)",
+    "funnel_stage": "desire",
+    "topic": "Hour-by-hour midnight timeline of an overnight murder mystery stay in Gurugram, showing the progression from luxury check-in to intense clue-hunting and 2 AM final confession",
+    "occasion_anchor": "Weekend squad staycation",
+    "hook_style": "Timestamped timeline hook",
+    "angle": "Showcase the exact 7 PM to 2 AM night flow with high-energy visuals of clue discoveries, actor interactions, and mansion relaxation to eliminate friction and spark instant group FOMO",
+    "target_length_s": 22,
+    "experiment": "Timestamped on-screen text overlays (07:00 PM -> 11:30 PM -> 02:00 AM) to test if structured timeline retention boosts watch time past 5 seconds",
+    "rationale": "The previous reel underperformed with a 3.3s watch time because a negative contrast hook ('This is not a Mystery Room') felt defensive and lacked visual momentum. We fix this by shifting to an unused pillar (How the experience works) using a high-retention timestamped breakdown. This shows potential bookers the exact emotional arc from check-in to late-night payoff, driving high-intent DMs for upcoming weekend slots."
+  },
+  "package": {
+    "hook_text": "7 PM to 2 AM Inside a Mystery Mansion",
+    "voiceover_script": "Seven PM. You check into a luxury private mansion in Gurugram with your best friends. Eleven PM. The lights dim, hidden clues emerge, and live characters arrive to challenge your squad. Two AM. The final confession drops before anyone can sleep. Send this to your group and DM us now to reserve your weekend.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "luxury mansion entrance night dim lighting cinematic",
+        "sound_effect": "door opening sound",
+        "on_screen_text": "07:00 PM - Luxury Check-In with Your Squad",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "candle flame flickering dark room close up",
+        "sound_effect": "fire crackling",
+        "on_screen_text": "11:30 PM - Hidden Clues & Live Characters Arrive",
+        "duration_s": 5.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "old letter and magnifying glass on wooden desk",
+        "sound_effect": "clock ticking slow",
+        "on_screen_text": "01:00 AM - Deciphering the Final Evidence",
+        "duration_s": 6.0
+      },
+      {
+        "scene_number": 4,
+        "search_query": "dark empty vintage hallway lamp cinematic shadow",
+        "sound_effect": "suspense drone",
+        "on_screen_text": "02:00 AM - The Final Midnight Confession",
+        "duration_s": 6.0
+      }
+    ],
+    "caption": "Here is what an overnight murder mystery stay in Gurugram actually looks like from check-in to 2 AM \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\u2728\n\nBook the private mansion for your group, decode clues across hidden rooms, and piece together the story with live characters before sunrise.\n\nDM us 'STAY' right now to reserve your squad's weekend slot before they sell out!\n\n\ud83d\udccd Location: Gurugram, Delhi-NCR",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "noida",
+      "murdermystery",
+      "immersiveexperience",
+      "staycation",
+      "thingstodoindelhi",
+      "weekendstaycation",
+      "birthdayplan",
+      "bacheloretteparty",
+      "delhithingstodo"
+    ]
+  }
+}

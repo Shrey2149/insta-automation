@@ -1,0 +1,70 @@
+{
+  "brief": {
+    "content_pillar": "Friends' weekend getaway / squad trip",
+    "funnel_stage": "desire",
+    "topic": "Booking an 8-person secret squad getaway in Greater Noida where one friend is secretly assigned as the murderer",
+    "occasion_anchor": "Upcoming Weekend Squad Trip",
+    "hook_style": "Role-Play Challenge / Visual Group Stakes Hook",
+    "angle": "Showcasing the adrenaline and squad chaos of an overnight mystery stay where your closest friend is plotting against you, driving high-intent weekend bookings.",
+    "target_length_s": 22,
+    "experiment": "Testing a high-friction visual suspect reveal in frame 1 combined with a direct 'DM to claim this weekend' CTA overlay to boost booking conversion.",
+    "rationale": "Last reel underperformed on watch time (3.3s) due to abstract category differentiation ('Not an escape room') without immediate visual drama. This reel fixes that by showing an 8-friend squad receiving secret role cards in Greater Noida within 2 seconds, tapping into squad trip FOMO for Desire-stage bookings."
+  },
+  "package": {
+    "hook_text": "One of your friends is lying",
+    "voiceover_script": "Imagine booking a private luxury mansion in Greater Noida for eight of your closest friends. You settle in for the weekend, but there is a catch. One of you has been secretly assigned to play the murderer. Who will survive the night? Send this to your squad and message us to book your weekend stay.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "cinematic dark moody living room candle light",
+        "sound_effect": "whispering wind",
+        "on_screen_text": "8 friends. 1 secret murderer.",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 2,
+        "search_query": "hands opening vintage envelope dark desk close up",
+        "sound_effect": "paper tearing",
+        "on_screen_text": "Everyone gets a secret role",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "dark empty mansion hallway dim lights flickering",
+        "sound_effect": "creaking floorboards",
+        "on_screen_text": "Solve the mystery before morning",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "old magnifying glass on antique map vintage desk",
+        "sound_effect": "clock ticking",
+        "on_screen_text": "Trust no one in your squad",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "dramatic low light vintage key on wooden table",
+        "sound_effect": "suspense drone",
+        "on_screen_text": "DM to claim this weekend",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Your next squad getaway in Greater Noida comes with a killer secret \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\n\nBook an entire private mansion where your group of friends lives through an overnight murder mystery. Uncover hidden clues, interrogate your squad, and figure out who is lying before morning.\n\nSlots for upcoming weekends are going fast. DM us right now to reserve your date!\n\n\ud83d\udccd Greater Noida, Delhi-NCR | DM @mysterymansion.in to book \ud83c\udff0",
+    "hashtags": [
+      "mysterymansion",
+      "greaternoida",
+      "noida",
+      "delhincr",
+      "murdermystery",
+      "mysterydinner",
+      "immersiveexperience",
+      "staycation",
+      "weekendgetaway",
+      "squadgoals",
+      "birthdayplans",
+      "delhithingstodo",
+      "thingstodoindelhi"
+    ]
+  }
+}

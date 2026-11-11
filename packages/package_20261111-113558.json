@@ -1,0 +1,70 @@
+{
+  "brief": {
+    "content_pillar": "Behind-the-scenes: characters, clues, the mansion itself",
+    "funnel_stage": "desire",
+    "topic": "Unboxing the physical prop evidence, sealed character dossiers, and locked cipher safes waiting inside the Gurugram villa",
+    "occasion_anchor": "Upcoming weekend squad sleepover in Gurugram",
+    "hook_style": "Tactile Reveal / Visual Unboxing Hook",
+    "angle": "Showcasing the high-production physical game elements\u2014UV blacklights, customized character folders, and locked prop safes\u2014to build intense FOMO and give squad organizers concrete visual proof of the immersive quality so they DM to lock in upcoming weekend slots.",
+    "target_length_s": 22,
+    "experiment": "Testing a tactile prop-reveal visual in Frame 1 (opening a locked cipher box) rather than text-heavy category contrast to lift retention past the 5.2s account median.",
+    "rationale": "The previous reel underperformed with a 3.3s watch time because its text-focused 'This is not an escape room' premise lacked immediate visual traction and tangible proof. By rotating to Pillar 14 (Behind-the-scenes / clues) and highlighting physical props and secret dossiers, this reel gives prospective bookers a visceral preview of the actual gameplay experience, directly driving DM inquiries and bookings for upcoming weekend dates."
+  },
+  "package": {
+    "hook_text": "Inside Gurugram's secret mystery mansion",
+    "voiceover_script": "Your next Gurugram sleepover comes with secret cipher safes, sealed character dossiers, and UV lights waiting in the dark. Bring eight friends, lock the doors, and uncover who among you is guilty. Weekend slots in Gurugram are filling fast. Send us a direct message now to reserve your mansion stay.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "hand opening vintage cipher lock brass box close up",
+        "sound_effect": "metallic lock clicking",
+        "on_screen_text": "Inside your Gurugram sleepover",
+        "duration_s": 4.0
+      },
+      {
+        "scene_number": 2,
+        "search_query": "hands opening wax sealed envelope dark desk",
+        "sound_effect": "paper rustling",
+        "on_screen_text": "Sealed dossiers for everyone",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "uv blacklight revealing secret glowing clues manuscript",
+        "sound_effect": "eerie electronic hum",
+        "on_screen_text": "UV clues hidden in the dark",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "dark moody corridor candle light shadows background",
+        "sound_effect": "suspense drone",
+        "on_screen_text": "An immersive overnight stay",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "old key unlocking heavy wooden door dark",
+        "sound_effect": "creaking door key turn",
+        "on_screen_text": "DM to lock your weekend slot",
+        "duration_s": 4.5
+      }
+    ],
+    "caption": "Planning a weekend squad sleepover in Gurugram? Step into an immersive overnight mystery where secret cipher safes, character dossiers, and UV light clues await your group inside a private villa. DM us to reserve your stay for upcoming weekend dates.",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "noida",
+      "murdermystery",
+      "mysterydinner",
+      "immersiveexperience",
+      "staycation",
+      "bacheloretteparty",
+      "birthdayplan",
+      "weekendgetaway",
+      "delhithingstodo",
+      "gurugramdiaries"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Family gathering / reunion",
+    "funnel_stage": "awareness",
+    "topic": "Multi-generational family reunion staycation at a private murder mystery mansion estate in Greater Noida",
+    "occasion_anchor": "Annual Family Reunion",
+    "hook_style": "Discovery / Visual Group Mechanics Reveal",
+    "angle": "Revealing a secret multi-generational family staycation spot in Greater Noida where extended families solve a private murder mystery overnight instead of booking generic resorts.",
+    "target_length_s": 22,
+    "experiment": "Testing an immediate frame 1 on-screen location text overlay ('Greater Noida Family Mansion') paired with visual clue-opening shots to boost initial 3-second retention.",
+    "rationale": "The previous reel underperformed with a 3.3s watch time (median 5.2s) due to relying on a text-heavy escape-room contrast hook without showing dynamic group gameplay in frame 1. To fix retention and reach new audiences, this reel pivots to the untapped 'Family gathering / reunion' pillar for awareness. Frame 1 immediately shows 8-12 family members discovering clues together with visible location tags, driving curiosity and shares without hard-selling bookings."
+  },
+  "package": {
+    "hook_text": "Greater Noida Secret Mansion Mystery Stay",
+    "voiceover_script": "Did you know there is a secret mansion in Greater Noida where your entire family can stay overnight and solve a live murder mystery. Skip the generic resort and gather three generations under one roof to uncover clues together. Follow mysterymansion dot in and tag someone who needs to know this exists.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "dark mansion estate exterior candle lantern night",
+        "sound_effect": "wind howling soft",
+        "on_screen_text": "Greater Noida Family Mansion",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "old letter wax seal opening candle close up",
+        "sound_effect": "paper rustling",
+        "on_screen_text": "An overnight live mystery experience",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 3,
+        "search_query": "dimly lit vintage dining table candles shadows",
+        "sound_effect": "silverware clinking soft",
+        "on_screen_text": "Gather all generations under one roof",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 4,
+        "search_query": "magnifying glass vintage map clues wooden desk",
+        "sound_effect": "clock ticking",
+        "on_screen_text": "Uncover secrets in a private estate",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "dark hallway vintage lanterns warm flickering light",
+        "sound_effect": "dramatic bass rumble",
+        "on_screen_text": "Follow @mysterymansion.in",
+        "duration_s": 5.0
+      }
+    ],
+    "caption": "There is a secret mansion in Greater Noida where your entire family can host an overnight murder mystery staycation! \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\n\nReplace generic resort trips with a private estate stay where cousins, parents, and grandparents team up to solve a live story together.\n\nTag someone who needs to know this exists and follow @mysterymansion.in for unique Delhi-NCR stays! \u2728\n\n\ud83d\udccd Greater Noida, Delhi-NCR",
+    "hashtags": [
+      "mysterymansion",
+      "greaternoida",
+      "delhincr",
+      "noida",
+      "murdermystery",
+      "immersiveexperience",
+      "staycation",
+      "familyreunion",
+      "familygetaway",
+      "delhithingstodo",
+      "weekendgetaway",
+      "uniqueexperiences"
+    ]
+  }
+}

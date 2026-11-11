@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "content_pillar": "Couples' date night / anniversary",
+    "funnel_stage": "awareness",
+    "topic": "Double-date overnight mystery staycation in Gurugram for couples seeking alternatives to generic restaurant dates.",
+    "occasion_anchor": "Double Date / Anniversary Getaway",
+    "hook_style": "Category Contrast & Discovery",
+    "angle": "Introducing Delhi-NCR's first overnight murder mystery villa designed for double-date getaways where couples solve a private crime story together.",
+    "target_length_s": 20,
+    "experiment": "Testing double-date visual positioning with immediate sub-location overlay (Gurugram) in frame 1 to measure watch-time lift against generic group hooks.",
+    "rationale": "The last reel underperformed at 3.3s watch time because it relied on negative text ('This is not an escape room') without a clear human occasion anchor. To fix this, we pivot to the fresh Couples/Double Date pillar, visually opening with 2 couples arriving at a private villa in Gurugram to create immediate relevance and awareness for Mystery Mansion."
+  },
+  "package": {
+    "hook_text": "Ditch basic dinner dates in Gurugram",
+    "voiceover_script": "Looking for a unique double date idea in Gurugram. Instead of another crowded restaurant, imagine booking a private luxury villa for an overnight stay where a crime mystery unfolds around you. Search for hidden clues together and unmask the killer before sunrise. Tag your double date crew who needs to know this.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "search_query": "couples entering moody dark luxury mansion night",
+        "sound_effect": "wind blowing night",
+        "on_screen_text": "Upgrade your double date in Gurugram",
+        "duration_s": 3.5
+      },
+      {
+        "scene_number": 2,
+        "search_query": "candle flame flickering dark room close up",
+        "sound_effect": "fire crackling",
+        "on_screen_text": "A private overnight mystery staycation",
+        "duration_s": 4
+      },
+      {
+        "scene_number": 3,
+        "search_query": "old letter and magnifying glass on wooden desk",
+        "sound_effect": "paper rustling",
+        "on_screen_text": "Solve a private crime story together",
+        "duration_s": 4
+      },
+      {
+        "scene_number": 4,
+        "search_query": "dark empty vintage hallway wall lamp shadows",
+        "sound_effect": "creaking door",
+        "on_screen_text": "Search hidden clues before sunrise",
+        "duration_s": 4.5
+      },
+      {
+        "scene_number": 5,
+        "search_query": "lantern glow in dark corridor slow cinematic motion",
+        "sound_effect": "suspense drone",
+        "on_screen_text": "Tag your double date crew",
+        "duration_s": 4
+      }
+    ],
+    "caption": "Skip the usual dinner dates in Gurugram and book a private murder mystery staycation with your favorite couple. \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\n\nMystery Mansion lets you and your double date crew rent a private villa overnight to solve an immersive crime story together. Uncover hidden clues and unravel secrets while enjoying a cozy getaway.\n\nTag your double date partners who need to know this exists! \u2728\n\n\ud83d\udccd Gurugram, Delhi-NCR",
+    "hashtags": [
+      "mysterymansion",
+      "gurugram",
+      "delhincr",
+      "murdermystery",
+      "mysterydinner",
+      "immersiveexperience",
+      "staycation",
+      "thingstodoindelhi",
+      "doubledate",
+      "anniversarygetaway",
+      "delhithingstodo",
+      "weekendvibes"
+    ]
+  }
+}
